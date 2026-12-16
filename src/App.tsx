@@ -50,7 +50,9 @@ const INITIAL_FILTERS: CatalogFilters = {
 };
 
 function parsePath(pathname: string): { route: ViewRoute; phoneSlug?: string; brandSlug?: string } {
-  const path = pathname.toLowerCase().replace(/\/$/, '') || '/';
+  const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+  const stripped = base && pathname.toLowerCase().startsWith(base.toLowerCase()) ? pathname.slice(base.length) || '/' : pathname;
+  const path = stripped.toLowerCase().replace(/\/$/, '') || '/';
   if (path === '/admin') return { route: 'admin' };
   if (path === '/phones') return { route: 'phones' };
   if (path === '/compare') return { route: 'compare' };
@@ -231,7 +233,9 @@ function AppContent() {
   const navigateTo = (nextRoute: ViewRoute, pathOverride?: string) => {
     setRoute(nextRoute);
     if (typeof window !== 'undefined') {
-      const path = pathOverride ?? routePath(nextRoute);
+      const logicalPath = pathOverride ?? routePath(nextRoute);
+      const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+      const path = `${base}${logicalPath === '/' ? '/' : logicalPath}`;
       if (window.location.pathname !== path) window.history.pushState(null, '', path);
     }
     window.scrollTo({ top: 0, behavior: 'smooth' });

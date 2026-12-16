@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /admin
 
-Sitemap: https://YOUR-DOMAIN.example/sitemap.xml
+Sitemap: https://jaform2.github.io/Phonedam/sitemap.xml

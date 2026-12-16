@@ -44,9 +44,10 @@ export const SmartImage: React.FC<SmartImageProps> = ({
     );
   }
 
+  const resolvedSrc = src.startsWith('/') ? `${import.meta.env.BASE_URL.replace(/\/$/, '')}${src}` : src;
   return (
     <img
-      src={src}
+      src={resolvedSrc}
       alt={alt}
       referrerPolicy="no-referrer"
       onError={() => setHasError(true)}
