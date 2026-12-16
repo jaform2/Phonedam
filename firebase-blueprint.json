@@ -1,0 +1,241 @@
+{
+  "entities": {
+    "PhoneDocument": {
+      "title": "PhoneDocument",
+      "description": "Public smartphone catalog record supporting verified, sample_demo, and unverified Bangladesh pricing and specifications.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "slug": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 140
+        },
+        "brand": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64
+        },
+        "model": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 140
+        },
+        "category": {
+          "type": "string",
+          "enum": ["Flagship", "Midrange", "Budget", "Gaming"]
+        },
+        "releaseYear": {
+          "type": "integer"
+        },
+        "era": {
+          "type": "string",
+          "enum": ["New Release", "Current", "Classic / Old", "Discontinued"]
+        },
+        "specVerificationState": {
+          "type": "string",
+          "enum": ["verified_reference", "unverified", "sample_demo"]
+        },
+        "dataOrigin": {
+          "type": "string",
+          "enum": ["verified", "sample_demo", "unverified"]
+        },
+        "networkType": {
+          "type": "string",
+          "enum": ["4G", "5G"]
+        },
+        "is5G": {
+          "type": "boolean"
+        },
+        "isFeatured": {
+          "type": "boolean"
+        },
+        "isLatest": {
+          "type": "boolean"
+        },
+        "isDeleted": {
+          "type": "boolean"
+        },
+        "image": {
+          "type": "string",
+          "maxLength": 1000
+        },
+        "gallery": {
+          "type": "array"
+        },
+        "basePriceBDT": {
+          "type": "number"
+        },
+        "priceNote": {
+          "type": "object"
+        },
+        "variants": {
+          "type": "array"
+        },
+        "colors": {
+          "type": "array"
+        },
+        "highlights": {
+          "type": "object"
+        },
+        "ratings": {
+          "type": "object"
+        },
+        "verdict": {
+          "type": "object"
+        },
+        "pros": {
+          "type": "array"
+        },
+        "cons": {
+          "type": "array"
+        },
+        "specs": {
+          "type": "object"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "id",
+        "slug",
+        "brand",
+        "model",
+        "category",
+        "networkType",
+        "is5G",
+        "isFeatured",
+        "isLatest",
+        "isDeleted",
+        "image",
+        "gallery",
+        "priceNote",
+        "variants",
+        "colors",
+        "highlights",
+        "ratings",
+        "verdict",
+        "pros",
+        "cons",
+        "specs",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "AdminUser": {
+      "title": "AdminUser",
+      "description": "Authorized PhoneDam BD administrator record keyed by Firebase Auth UID.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "minLength": 4,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "email": {
+          "type": "string",
+          "format": "email",
+          "minLength": 5,
+          "maxLength": 160
+        },
+        "displayName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100
+        },
+        "role": {
+          "type": "string",
+          "enum": ["super_admin", "editor"]
+        },
+        "addedBy": {
+          "type": "string",
+          "minLength": 4,
+          "maxLength": 128
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["uid", "email", "displayName", "role", "addedBy", "createdAt", "updatedAt"]
+    },
+    "ImportAuditLog": {
+      "title": "ImportAuditLog",
+      "description": "Immutable admin audit log recording bulk CSV or JSON catalog imports.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "sourceType": {
+          "type": "string",
+          "enum": ["csv", "json"]
+        },
+        "importedModelsCount": {
+          "type": "integer"
+        },
+        "importedVariantsCount": {
+          "type": "integer"
+        },
+        "skippedDuplicatesCount": {
+          "type": "integer"
+        },
+        "errorCount": {
+          "type": "integer"
+        },
+        "performedByUid": {
+          "type": "string",
+          "minLength": 4,
+          "maxLength": 128
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "id",
+        "sourceType",
+        "importedModelsCount",
+        "importedVariantsCount",
+        "skippedDuplicatesCount",
+        "errorCount",
+        "performedByUid",
+        "createdAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/phones/{phoneId}": {
+      "schema": { "$ref": "#/entities/PhoneDocument" },
+      "description": "Publicly readable catalog phones managed and persisted by verified admins."
+    },
+    "/admins/{userId}": {
+      "schema": { "$ref": "#/entities/AdminUser" },
+      "description": "Authorized admin role allowlist strictly isolated from public users."
+    },
+    "/importLogs/{logId}": {
+      "schema": { "$ref": "#/entities/ImportAuditLog" },
+      "description": "Admin-only immutable history of bulk CSV and JSON imports."
+    }
+  }
+}

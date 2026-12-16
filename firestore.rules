@@ -1,0 +1,185 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Global Safety Net (Default-Deny)
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // Core Reusable Hardened Primitives
+    function isValidId(id) {
+      return id is string && id.size() >= 2 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isEmailVerified() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    function isBootstrappedAdmin() {
+      return isEmailVerified() && request.auth.token.email == 'jafarislam329@gmail.com';
+    }
+
+    function isAdmin() {
+      return isBootstrappedAdmin() || (
+        isEmailVerified() &&
+        exists(/databases/$(database)/documents/admins/$(request.auth.uid))
+      );
+    }
+
+    // Validation Blueprint: PhoneDocument
+    function isValidPhoneDoc(data, phoneId) {
+      let requiredKeys = [
+        'id', 'slug', 'brand', 'model', 'category', 'networkType',
+        'is5G', 'isFeatured', 'isLatest', 'isDeleted', 'image',
+        'gallery', 'priceNote', 'variants', 'colors', 'highlights',
+        'ratings', 'verdict', 'pros', 'cons', 'specs',
+        'createdAt', 'updatedAt'
+      ];
+      let allowedKeys = [
+        'id', 'slug', 'brand', 'model', 'category', 'releaseYear', 'era',
+        'specVerificationState', 'dataOrigin', 'networkType', 'is5G',
+        'isFeatured', 'isLatest', 'isDeleted', 'image', 'gallery',
+        'basePriceBDT', 'priceNote', 'variants', 'colors', 'highlights',
+        'ratings', 'verdict', 'pros', 'cons', 'specs', 'createdAt', 'updatedAt'
+      ];
+
+      return data.keys().hasAll(requiredKeys)
+        && data.keys().hasOnly(allowedKeys)
+        && data.id is string && data.id == phoneId && data.id.size() <= 128
+        && data.slug is string && data.slug.size() >= 2 && data.slug.size() <= 140
+        && data.brand is string && data.brand.size() >= 1 && data.brand.size() <= 64
+        && data.model is string && data.model.size() >= 1 && data.model.size() <= 140
+        && data.category in ['Flagship', 'Midrange', 'Budget', 'Gaming']
+        && (!('releaseYear' in data) || (data.releaseYear is int && data.releaseYear >= 1995 && data.releaseYear <= 2035))
+        && (!('era' in data) || data.era in ['New Release', 'Current', 'Classic / Old', 'Discontinued'])
+        && (!('specVerificationState' in data) || data.specVerificationState in ['verified_reference', 'unverified', 'sample_demo'])
+        && (!('dataOrigin' in data) || data.dataOrigin in ['verified', 'sample_demo', 'unverified'])
+        && data.networkType in ['4G', '5G']
+        && data.is5G is bool
+        && data.isFeatured is bool
+        && data.isLatest is bool
+        && data.isDeleted is bool
+        && data.image is string && data.image.size() <= 1000
+        && data.gallery is list && data.gallery.size() <= 24
+        && (!('basePriceBDT' in data) || data.basePriceBDT == null || (data.basePriceBDT is number && data.basePriceBDT >= 0))
+        && data.priceNote is map
+        && data.variants is list && data.variants.size() >= 1 && data.variants.size() <= 40
+        && data.colors is list && data.colors.size() <= 20
+        && data.highlights is map
+        && data.ratings is map
+        && data.verdict is map
+        && data.pros is list && data.pros.size() <= 15
+        && data.cons is list && data.cons.size() <= 15
+        && data.specs is map
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    // Validation Blueprint: AdminUser
+    function isValidAdminDoc(data, userId) {
+      return data.keys().hasAll(['uid', 'email', 'displayName', 'role', 'addedBy', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly(['uid', 'email', 'displayName', 'role', 'addedBy', 'createdAt', 'updatedAt'])
+        && data.uid is string && data.uid == userId && data.uid.size() >= 4 && data.uid.size() <= 128
+        && data.email is string && data.email.size() >= 5 && data.email.size() <= 160
+        && data.displayName is string && data.displayName.size() >= 1 && data.displayName.size() <= 100
+        && data.role in ['super_admin', 'editor']
+        && data.addedBy is string && data.addedBy.size() >= 4 && data.addedBy.size() <= 128
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    // Validation Blueprint: ImportAuditLog
+    function isValidImportLog(data, logId) {
+      return data.keys().hasAll([
+          'id', 'sourceType', 'importedModelsCount', 'importedVariantsCount',
+          'skippedDuplicatesCount', 'errorCount', 'performedByUid', 'createdAt'
+        ])
+        && data.keys().hasOnly([
+          'id', 'sourceType', 'importedModelsCount', 'importedVariantsCount',
+          'skippedDuplicatesCount', 'errorCount', 'performedByUid', 'createdAt'
+        ])
+        && data.id is string && data.id == logId && data.id.size() <= 128
+        && data.sourceType in ['csv', 'json']
+        && data.importedModelsCount is int && data.importedModelsCount >= 0
+        && data.importedVariantsCount is int && data.importedVariantsCount >= 0
+        && data.skippedDuplicatesCount is int && data.skippedDuplicatesCount >= 0
+        && data.errorCount is int && data.errorCount >= 0
+        && data.performedByUid is string && data.performedByUid.size() >= 4 && data.performedByUid.size() <= 128
+        && data.createdAt is timestamp;
+    }
+
+    // Public Phone Catalog Collection (Zero PII)
+    match /phones/{phoneId} {
+      allow get: if isValidId(phoneId);
+      allow list: if true;
+      allow create: if isAdmin()
+        && isValidId(phoneId)
+        && isValidPhoneDoc(incoming(), phoneId)
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+      allow update: if isAdmin()
+        && isValidId(phoneId)
+        && isValidPhoneDoc(incoming(), phoneId)
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'slug', 'brand', 'model', 'category', 'releaseYear', 'era',
+          'specVerificationState', 'dataOrigin', 'networkType', 'is5G',
+          'isFeatured', 'isLatest', 'isDeleted', 'image', 'gallery',
+          'basePriceBDT', 'priceNote', 'variants', 'colors', 'highlights',
+          'ratings', 'verdict', 'pros', 'cons', 'specs', 'updatedAt'
+        ]);
+      allow delete: if isAdmin() && isValidId(phoneId);
+    }
+
+    // Private Admin Allowlist Collection
+    match /admins/{userId} {
+      allow get: if isSignedIn() && isValidId(userId) && (isOwner(userId) || isAdmin());
+      allow list: if isAdmin();
+      allow create: if isAdmin()
+        && isValidId(userId)
+        && isValidAdminDoc(incoming(), userId)
+        && incoming().addedBy == request.auth.uid
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+      allow update: if isBootstrappedAdmin()
+        && isValidId(userId)
+        && isValidAdminDoc(incoming(), userId)
+        && incoming().uid == existing().uid
+        && incoming().addedBy == existing().addedBy
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'email', 'displayName', 'role', 'updatedAt'
+        ]);
+      allow delete: if isBootstrappedAdmin() && isValidId(userId);
+    }
+
+    // Admin-Only Immutable Import Audit Logs
+    match /importLogs/{logId} {
+      allow get, list: if isAdmin();
+      allow create: if isAdmin()
+        && isValidId(logId)
+        && isValidImportLog(incoming(), logId)
+        && incoming().performedByUid == request.auth.uid
+        && incoming().createdAt == request.time;
+      allow update, delete: if false;
+    }
+  }
+}

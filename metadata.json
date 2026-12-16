@@ -1,0 +1,6 @@
+{
+  "name": "PhoneDam BD",
+  "description": "Bangladesh-focused mobile phone price, specification, comparison, review, and tech news platform with full Bangla and English support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
