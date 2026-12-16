@@ -6,6 +6,7 @@ import {
 } from './additionalBrands';
 import { ARCHIVE_MODEL_SEEDS } from './archiveModels';
 import { CURRENT_MARKET_SEEDS } from './currentMarket';
+import { MARKET_EXPANSION_SEEDS } from './marketExpansion';
 import { SUPPORTED_BRANDS } from './brands';
 
 export const IMG_HERO_LINEUP = '/src/assets/images/hero_flagship_lineup_1795790021220.jpg';
@@ -1372,6 +1373,7 @@ const CORE_PHONE_SEEDS: RawPhoneSeed[] = [
 export const DEMO_PHONES: Phone[] = [
   ...CORE_PHONE_SEEDS,
   ...CURRENT_MARKET_SEEDS,
+  ...MARKET_EXPANSION_SEEDS,
   ...ADDITIONAL_BRAND_SEEDS,
   ...ARCHIVE_MODEL_SEEDS,
 ].map(hydratePhoneFromSeed);

@@ -1,0 +1,1 @@
+{"note":"Edit a price here and redeploy: the site shows the new price, keeps the old one as previous price, and shows lastVerified + source. See PRICE-UPDATE.md. Admin dashboard (Firestore) edits override this file.","prices":{},"updatedAt":"2026-12-16"}

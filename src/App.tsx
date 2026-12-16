@@ -22,6 +22,7 @@ import {
   savePhoneToFirestore,
   subscribePublicPhones,
 } from './services/firestoreCatalog';
+import { applyPriceOverrides, loadPriceOverrides, PriceOverride } from './services/priceOverrides';
 import { CatalogFilters, Phone, UserReview, ViewRoute } from './types/phone';
 import {
   clearImportedPhonesFromStorage,
@@ -166,6 +167,13 @@ function AppContent() {
     [firestorePhones, demoIdSet]
   );
 
+  const [priceOverrides, setPriceOverrides] = useState<Record<string, PriceOverride>>({});
+  useEffect(() => {
+    let active = true;
+    loadPriceOverrides().then((o) => { if (active) setPriceOverrides(o); });
+    return () => { active = false; };
+  }, []);
+
   const catalogPhones = useMemo(() => {
     const byId = new Map<string, Phone>();
     for (const phone of DEMO_PHONES) {
@@ -207,8 +215,8 @@ function AppContent() {
       }
     }
 
-    return Array.from(byId.values());
-  }, [importedPhones, firestorePhones]);
+    return applyPriceOverrides(Array.from(byId.values()), priceOverrides);
+  }, [importedPhones, firestorePhones, priceOverrides]);
 
   const [userReviews, setUserReviews] = useState<UserReview[]>(() => {
     try {

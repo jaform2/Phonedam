@@ -545,7 +545,13 @@ export const PHONE_MEDIA: Record<string, PhoneMediaEntry> = {
 export function getPhoneMedia(phoneId: string): PhoneMediaEntry {
   const entry = PHONE_MEDIA[phoneId];
   if (!entry) {
-    return { colors: [], gallery: [] };
+    // Original generated artwork card (scripts/generate-phone-images.mjs),
+    // so every catalog model shows an image even without a real photo.
+    const image = `/images/phones/${phoneId}.svg`;
+    return {
+      colors: [{ id: 'standard', name: { en: 'Standard', bn: 'স্ট্যান্ডার্ড' }, hex: '#3a3f47', image }],
+      gallery: [{ id: `${phoneId}-artwork`, view: 'front', colorId: 'standard', label: { en: 'PhoneDam artwork', bn: 'PhoneDam আর্টওয়ার্ক' }, image }],
+    };
   }
   return {
     colors: entry.colors.filter((c) => Boolean(c.image)),
