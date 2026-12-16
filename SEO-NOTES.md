@@ -1,5 +1,6 @@
 # PhoneDam SEO notes
 
-Before submitting to Google Search Console, replace `https://YOUR-DOMAIN.example` in `public/sitemap.xml` and `public/robots.txt` with the real live domain (no trailing slash), redeploy, then submit `/sitemap.xml`.
+Live domain: https://jaform2.github.io/Phonedam/ (GitHub Pages, Source: GitHub Actions).
+Sitemap: https://jaform2.github.io/Phonedam/sitemap.xml — submit this in Google Search Console after verifying the property.
 
-Routes: `/phones`, `/brand/<brand>-mobile-price-in-bangladesh`, `/phone/<model>-price-in-bangladesh`, `/compare`, `/reviews`, `/news`, `/guides`. Hosting must rewrite unknown paths to `index.html` (SPA fallback) for direct visits.
+Routes: `/phones`, `/brand/<brand>-mobile-price-in-bangladesh`, `/phone/<model>-price-in-bangladesh`, `/compare`, `/reviews`, `/news`, `/guides`. SPA fallback via 404.html copy in the deploy workflow.
