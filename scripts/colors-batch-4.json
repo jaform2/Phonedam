@@ -1,0 +1,422 @@
+{
+  "tecno-spark-40-pro-plus": [
+    {
+      "name": "Nebula Black",
+      "hex": "#1B1B22"
+    },
+    {
+      "name": "Aurora White",
+      "hex": "#F2F0EB"
+    },
+    {
+      "name": "Moon Titanium",
+      "hex": "#B8B4AC"
+    },
+    {
+      "name": "Tundra Green",
+      "hex": "#5F7A68"
+    }
+  ],
+  "tecno-pova-7-pro-5g": [
+    {
+      "name": "Geek Black",
+      "hex": "#1A1A1E"
+    },
+    {
+      "name": "Dynamic Grey",
+      "hex": "#8A8D91"
+    },
+    {
+      "name": "Neon Cyan",
+      "hex": "#7FD8C9"
+    }
+  ],
+  "itel-a80": [
+    {
+      "name": "Sandstone Black",
+      "hex": "#232323"
+    },
+    {
+      "name": "Glacier White",
+      "hex": "#F4F6F7"
+    },
+    {
+      "name": "Wave Blue",
+      "hex": "#5B8CC0"
+    }
+  ],
+  "itel-s24": [
+    {
+      "name": "Dawn White",
+      "hex": "#F3EFE8"
+    },
+    {
+      "name": "Coastline Blue",
+      "hex": "#6FA8C9"
+    },
+    {
+      "name": "Starry Black",
+      "hex": "#1E2126"
+    }
+  ],
+  "itel-rs4": [
+    {
+      "name": "Silvery White",
+      "hex": "#EDEFF0"
+    },
+    {
+      "name": "Elegant Beige",
+      "hex": "#D8C3A5"
+    },
+    {
+      "name": "Lurex Black",
+      "hex": "#1C1C20"
+    }
+  ],
+  "walton-orbit-y72": [
+    {
+      "name": "Lunar Black",
+      "hex": "#1E2024"
+    },
+    {
+      "name": "Arctic Blue",
+      "hex": "#7FB2D9"
+    },
+    {
+      "name": "Ember Ash",
+      "hex": "#8B7D74"
+    }
+  ],
+  "walton-nexg-n9": [
+    {
+      "name": "Mirror Black",
+      "hex": "#17181C"
+    },
+    {
+      "name": "Chrome White",
+      "hex": "#EFF1F2"
+    },
+    {
+      "name": "Mystic Cyan",
+      "hex": "#3FA7B8"
+    }
+  ],
+  "walton-nexg-n6": [
+    {
+      "name": "Bluish Green",
+      "hex": "#5FA8A0"
+    },
+    {
+      "name": "Sky Grey",
+      "hex": "#A9B4B8"
+    }
+  ],
+  "symphony-innova-20": [
+    {
+      "name": "Orchid Blue",
+      "hex": "#7C9CC4"
+    },
+    {
+      "name": "Sunshine Gold",
+      "hex": "#D9B36A"
+    },
+    {
+      "name": "Pearl White",
+      "hex": "#F4F1EA"
+    }
+  ],
+  "symphony-z60": [
+    {
+      "name": "Carbon Black",
+      "hex": "#1F2124"
+    },
+    {
+      "name": "Honeydew Green",
+      "hex": "#B9D9A8"
+    },
+    {
+      "name": "Intense Green",
+      "hex": "#2E7D5B"
+    },
+    {
+      "name": "Frost Blue",
+      "hex": "#A9CBE8"
+    }
+  ],
+  "symphony-innova-10": [
+    {
+      "name": "Mirror Sky Blue",
+      "hex": "#8FC1E3"
+    },
+    {
+      "name": "Icy Blue",
+      "hex": "#C4DFF0"
+    },
+    {
+      "name": "Shadow Purple",
+      "hex": "#6B5B8E"
+    },
+    {
+      "name": "Aurora Green",
+      "hex": "#7FC8A9"
+    }
+  ],
+  "motorola-moto-g06-power": [
+    {
+      "name": "Pantone Laurel Oak",
+      "hex": "#8A7B5C"
+    },
+    {
+      "name": "Pantone Tapestry",
+      "hex": "#4A5D8A"
+    },
+    {
+      "name": "Pantone Tendril",
+      "hex": "#9DBE8C"
+    }
+  ],
+  "motorola-moto-g85-5g": [
+    {
+      "name": "Olive Green",
+      "hex": "#6B7250"
+    },
+    {
+      "name": "Cobalt Blue",
+      "hex": "#2C4A8A"
+    },
+    {
+      "name": "Urban Grey",
+      "hex": "#7A7D80"
+    }
+  ],
+  "motorola-edge-60-pro": [
+    {
+      "name": "Pantone Shadow",
+      "hex": "#5A5E5A"
+    },
+    {
+      "name": "Pantone Dazzling Blue",
+      "hex": "#2F5FB3"
+    },
+    {
+      "name": "Pantone Sparkling Grape",
+      "hex": "#6E3B5E"
+    }
+  ],
+  "nokia-c12-pro": [
+    {
+      "name": "Dark Cyan",
+      "hex": "#14555E"
+    },
+    {
+      "name": "Charcoal",
+      "hex": "#3A3D40"
+    },
+    {
+      "name": "Light Mint",
+      "hex": "#C4E6D4"
+    }
+  ],
+  "nokia-3210-4g": [
+    {
+      "name": "Scuba Blue",
+      "hex": "#2E7FB8"
+    },
+    {
+      "name": "Y2K Gold",
+      "hex": "#D4AF37"
+    },
+    {
+      "name": "Grunge Black",
+      "hex": "#232426"
+    }
+  ],
+  "nothing-cmf-phone-1": [
+    {
+      "name": "Black",
+      "hex": "#1A1A1A"
+    },
+    {
+      "name": "Orange",
+      "hex": "#E86A17"
+    },
+    {
+      "name": "Light Green",
+      "hex": "#B9D8B4"
+    },
+    {
+      "name": "Blue",
+      "hex": "#3B6EA5"
+    }
+  ],
+  "nothing-phone-3a-pro": [
+    {
+      "name": "Black",
+      "hex": "#1A1A1C"
+    },
+    {
+      "name": "Gray",
+      "hex": "#9AA0A3"
+    }
+  ],
+  "nothing-phone-4a": [
+    {
+      "name": "White",
+      "hex": "#F2F2F0"
+    },
+    {
+      "name": "Black",
+      "hex": "#1A1A1C"
+    },
+    {
+      "name": "Blue",
+      "hex": "#7FA8C9"
+    },
+    {
+      "name": "Pink",
+      "hex": "#E8A9BE"
+    }
+  ],
+  "google-pixel-10": [
+    {
+      "name": "Indigo",
+      "hex": "#2E4FA3"
+    },
+    {
+      "name": "Frost",
+      "hex": "#DCE8F2"
+    },
+    {
+      "name": "Lemongrass",
+      "hex": "#D8D98A"
+    },
+    {
+      "name": "Obsidian",
+      "hex": "#232428"
+    }
+  ],
+  "google-pixel-10a": [
+    {
+      "name": "Lavender",
+      "hex": "#B9A8D9"
+    },
+    {
+      "name": "Berry",
+      "hex": "#C93B54"
+    },
+    {
+      "name": "Fog",
+      "hex": "#C9CFC9"
+    },
+    {
+      "name": "Obsidian",
+      "hex": "#232428"
+    }
+  ],
+  "google-pixel-8-pro": [
+    {
+      "name": "Obsidian",
+      "hex": "#232428"
+    },
+    {
+      "name": "Porcelain",
+      "hex": "#EFE9DC"
+    },
+    {
+      "name": "Bay",
+      "hex": "#7FA8D0"
+    },
+    {
+      "name": "Mint",
+      "hex": "#BFE3CF"
+    }
+  ],
+  "iqoo-z10-5g": [
+    {
+      "name": "Glacier Silver",
+      "hex": "#D7DBDE"
+    },
+    {
+      "name": "Stellar Black",
+      "hex": "#1D1F24"
+    }
+  ],
+  "iqoo-neo-10": [
+    {
+      "name": "Inferno Red",
+      "hex": "#B03A2E"
+    },
+    {
+      "name": "Titanium Chrome",
+      "hex": "#B9BCBE"
+    }
+  ],
+  "iqoo-z11-turbo": [
+    {
+      "name": "Floating Light",
+      "hex": "#8FB8D8"
+    },
+    {
+      "name": "Halo Pink",
+      "hex": "#EFC3D0"
+    },
+    {
+      "name": "Sky White",
+      "hex": "#F2F4F5"
+    },
+    {
+      "name": "Midnight Black",
+      "hex": "#1B1D22"
+    }
+  ],
+  "huawei-nova-15-max": [
+    {
+      "name": "Blush Gold",
+      "hex": "#D9B48F"
+    },
+    {
+      "name": "Lake Cyan",
+      "hex": "#6FA8B0"
+    },
+    {
+      "name": "Golden Black",
+      "hex": "#2A2520"
+    }
+  ],
+  "huawei-pura-80": [
+    {
+      "name": "Frosted Gold",
+      "hex": "#D9C29A"
+    },
+    {
+      "name": "Frosted White",
+      "hex": "#F0EEE9"
+    },
+    {
+      "name": "Frosted Black",
+      "hex": "#26272B"
+    },
+    {
+      "name": "Green",
+      "hex": "#7A9B7E"
+    }
+  ],
+  "huawei-mate-80-pro": [
+    {
+      "name": "Obsidian Black",
+      "hex": "#1E2024"
+    },
+    {
+      "name": "Snow White",
+      "hex": "#F4F5F5"
+    },
+    {
+      "name": "Dawn Gold",
+      "hex": "#D9BE8C"
+    },
+    {
+      "name": "Spruce Green",
+      "hex": "#4E6E5E"
+    }
+  ]
+}

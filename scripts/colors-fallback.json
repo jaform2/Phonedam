@@ -1,0 +1,266 @@
+{
+ "redmi-turbo-4": [
+  {
+   "name": "Shadow Black",
+   "hex": "#18181B"
+  },
+  {
+   "name": "Ice Blue",
+   "hex": "#93C5FD"
+  }
+ ],
+ "poco-x7-pro": [
+  {
+   "name": "POCO Yellow",
+   "hex": "#FACC15"
+  },
+  {
+   "name": "Obsidian Black",
+   "hex": "#18181B"
+  }
+ ],
+ "infinix-hot-50-pro-plus": [
+  {
+   "name": "Titanium Grey",
+   "hex": "#64748B"
+  },
+  {
+   "name": "Dreamy Purple",
+   "hex": "#8B5CF6"
+  }
+ ],
+ "google-pixel-9": [
+  {
+   "name": "Obsidian",
+   "hex": "#1F2937"
+  },
+  {
+   "name": "Porcelain",
+   "hex": "#F1EFEA"
+  }
+ ],
+ "honor-200-5g": [
+  {
+   "name": "Moonlight White",
+   "hex": "#F1F5F9"
+  },
+  {
+   "name": "Emerald Green",
+   "hex": "#0F766E"
+  }
+ ],
+ "huawei-pura-70": [
+  {
+   "name": "Snowy White",
+   "hex": "#F8FAFC"
+  },
+  {
+   "name": "Feather Black",
+   "hex": "#1E293B"
+  }
+ ],
+ "nokia-g42-5g": [
+  {
+   "name": "So Purple",
+   "hex": "#7E22CE"
+  },
+  {
+   "name": "So Grey",
+   "hex": "#64748B"
+  }
+ ],
+ "walton-orbit-y70": [
+  {
+   "name": "Deep Cyan",
+   "hex": "#0E7490"
+  },
+  {
+   "name": "Graphite Black",
+   "hex": "#1E293B"
+  }
+ ],
+ "symphony-innova-30": [
+  {
+   "name": "Mirror Silver",
+   "hex": "#CBD5E1"
+  },
+  {
+   "name": "Space Green",
+   "hex": "#14532D"
+  }
+ ],
+ "itel-s25-ultra": [
+  {
+   "name": "Komodo Ocean",
+   "hex": "#0284C7"
+  },
+  {
+   "name": "Meteor Titanium",
+   "hex": "#475569"
+  }
+ ],
+ "samsung-galaxy-s10": [
+  {
+   "name": "Prism Black",
+   "hex": "#18181B"
+  },
+  {
+   "name": "Prism White",
+   "hex": "#F1F5F9"
+  }
+ ],
+ "samsung-galaxy-note-20-ultra": [
+  {
+   "name": "Mystic Bronze",
+   "hex": "#A98A78"
+  },
+  {
+   "name": "Mystic Black",
+   "hex": "#1F2937"
+  }
+ ],
+ "apple-iphone-11": [
+  {
+   "name": "Black",
+   "hex": "#18181B"
+  },
+  {
+   "name": "Green",
+   "hex": "#A7F3D0"
+  }
+ ],
+ "apple-iphone-13": [
+  {
+   "name": "Midnight",
+   "hex": "#1E293B"
+  },
+  {
+   "name": "Starlight",
+   "hex": "#F8FAFC"
+  }
+ ],
+ "poco-pocophone-f1": [
+  {
+   "name": "Graphite Black",
+   "hex": "#1F2937"
+  },
+  {
+   "name": "Steel Blue",
+   "hex": "#3B82F6"
+  }
+ ],
+ "oneplus-7-pro": [
+  {
+   "name": "Nebula Blue",
+   "hex": "#1D4ED8"
+  },
+  {
+   "name": "Mirror Gray",
+   "hex": "#4B5563"
+  }
+ ],
+ "nokia-3310-3g": [
+  {
+   "name": "Warm Red",
+   "hex": "#DC2626"
+  },
+  {
+   "name": "Charcoal",
+   "hex": "#334155"
+  }
+ ],
+ "lg-wing-5g": [
+  {
+   "name": "Aurora Gray",
+   "hex": "#374151"
+  }
+ ],
+ "walton-primo-zx4": [
+  {
+   "name": "Aurora Black",
+   "hex": "#1E293B"
+  }
+ ],
+ "symphony-z70": [
+  {
+   "name": "Reflective Green",
+   "hex": "#15803D"
+  },
+  {
+   "name": "Honey Blue",
+   "hex": "#0284C7"
+  }
+ ],
+ "helio-s80": [
+  {
+   "name": "Obsidian Black",
+   "hex": "#18181B"
+  },
+  {
+   "name": "Pearl Blue",
+   "hex": "#38BDF8"
+  }
+ ],
+ "maximus-d7": [
+  {
+   "name": "Dark Blue",
+   "hex": "#1E3A8A"
+  }
+ ],
+ "benco-v91": [
+  {
+   "name": "Sky Blue",
+   "hex": "#38BDF8"
+  },
+  {
+   "name": "Obsidian Black",
+   "hex": "#18181B"
+  }
+ ],
+ "iqoo-neo-9-pro": [
+  {
+   "name": "Fiery Red",
+   "hex": "#B91C1C"
+  },
+  {
+   "name": "Conqueror Black",
+   "hex": "#18181B"
+  }
+ ],
+ "asus-rog-phone-8": [
+  {
+   "name": "Phantom Black",
+   "hex": "#18181B"
+  },
+  {
+   "name": "Rebel Grey",
+   "hex": "#64748B"
+  }
+ ],
+ "sony-xperia-1-vi": [
+  {
+   "name": "Black",
+   "hex": "#18181B"
+  },
+  {
+   "name": "Khaki Green",
+   "hex": "#4D7C0F"
+  }
+ ],
+ "zte-nubia-redmagic-9-pro": [
+  {
+   "name": "Sleet Black",
+   "hex": "#18181B"
+  },
+  {
+   "name": "Cyclone Transparent",
+   "hex": "#334155"
+  }
+ ],
+ "lava-agni-3": [
+  {
+   "name": "Heather Glass",
+   "hex": "#6366F1"
+  }
+ ]
+}

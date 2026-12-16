@@ -1,0 +1,1946 @@
+{
+ "apple-iphone-11": [
+  {
+   "hex": "#18181B",
+   "name": "Black"
+  },
+  {
+   "hex": "#A7F3D0",
+   "name": "Green"
+  }
+ ],
+ "apple-iphone-12": [
+  {
+   "hex": "#1D1D1F",
+   "name": "Black"
+  },
+  {
+   "hex": "#F5F5F7",
+   "name": "White"
+  },
+  {
+   "hex": "#C1272D",
+   "name": "(PRODUCT)RED"
+  },
+  {
+   "hex": "#A7C1A8",
+   "name": "Green"
+  },
+  {
+   "hex": "#2F4B7C",
+   "name": "Blue"
+  }
+ ],
+ "apple-iphone-13": [
+  {
+   "hex": "#1E293B",
+   "name": "Midnight"
+  },
+  {
+   "hex": "#F8FAFC",
+   "name": "Starlight"
+  }
+ ],
+ "apple-iphone-14": [
+  {
+   "hex": "#232A35",
+   "name": "Midnight"
+  },
+  {
+   "hex": "#F0EAE0",
+   "name": "Starlight"
+  },
+  {
+   "hex": "#A7BCD6",
+   "name": "Blue"
+  },
+  {
+   "hex": "#C5B8D9",
+   "name": "Purple"
+  },
+  {
+   "hex": "#C1272D",
+   "name": "(PRODUCT)RED"
+  }
+ ],
+ "apple-iphone-15": [
+  {
+   "hex": "#2B2D30",
+   "name": "Black"
+  },
+  {
+   "hex": "#C9D6DF",
+   "name": "Blue"
+  },
+  {
+   "hex": "#C8D8C5",
+   "name": "Green"
+  },
+  {
+   "hex": "#F3E6A8",
+   "name": "Yellow"
+  },
+  {
+   "hex": "#F2D5D8",
+   "name": "Pink"
+  }
+ ],
+ "apple-iphone-16": [
+  {
+   "hex": "#2B2D30",
+   "name": "Black"
+  },
+  {
+   "hex": "#F5F5F7",
+   "name": "White"
+  },
+  {
+   "hex": "#F2A9C4",
+   "name": "Pink"
+  },
+  {
+   "hex": "#4FA8A0",
+   "name": "Teal"
+  },
+  {
+   "hex": "#5B7FD4",
+   "name": "Ultramarine"
+  }
+ ],
+ "apple-iphone-16-pro-max": [
+  {
+   "hex": "#3C3F42",
+   "name": "Black Titanium"
+  },
+  {
+   "hex": "#E8E6E1",
+   "name": "White Titanium"
+  },
+  {
+   "hex": "#B8AEA2",
+   "name": "Natural Titanium"
+  },
+  {
+   "hex": "#C2A284",
+   "name": "Desert Titanium"
+  }
+ ],
+ "apple-iphone-16e": [
+  {
+   "hex": "#2B2D30",
+   "name": "Black"
+  },
+  {
+   "hex": "#F5F5F7",
+   "name": "White"
+  }
+ ],
+ "apple-iphone-17": [
+  {
+   "hex": "#2E2E30",
+   "name": "Black"
+  },
+  {
+   "hex": "#F5F5F2",
+   "name": "White"
+  },
+  {
+   "hex": "#A7BFD4",
+   "name": "Mist Blue"
+  },
+  {
+   "hex": "#9AA88F",
+   "name": "Sage"
+  },
+  {
+   "hex": "#C3B2DB",
+   "name": "Lavender"
+  }
+ ],
+ "apple-iphone-17-pro": [
+  {
+   "hex": "#D96C33",
+   "name": "Cosmic Orange"
+  },
+  {
+   "hex": "#2E3D5C",
+   "name": "Deep Blue"
+  },
+  {
+   "hex": "#D8D9DB",
+   "name": "Silver"
+  }
+ ],
+ "apple-iphone-17-pro-max": [
+  {
+   "hex": "#E3E4E6",
+   "name": "Silver"
+  },
+  {
+   "hex": "#E07B39",
+   "name": "Cosmic Orange"
+  },
+  {
+   "hex": "#2E3A5C",
+   "name": "Deep Blue"
+  }
+ ],
+ "apple-iphone-air": [
+  {
+   "hex": "#2B2D30",
+   "name": "Space Black"
+  },
+  {
+   "hex": "#F5F3EE",
+   "name": "Cloud White"
+  },
+  {
+   "hex": "#E3D3B8",
+   "name": "Light Gold"
+  },
+  {
+   "hex": "#B9D2E8",
+   "name": "Sky Blue"
+  }
+ ],
+ "asus-rog-phone-8": [
+  {
+   "hex": "#18181B",
+   "name": "Phantom Black"
+  },
+  {
+   "hex": "#64748B",
+   "name": "Rebel Grey"
+  }
+ ],
+ "benco-v91": [
+  {
+   "hex": "#38BDF8",
+   "name": "Sky Blue"
+  },
+  {
+   "hex": "#18181B",
+   "name": "Obsidian Black"
+  }
+ ],
+ "google-pixel-10": [
+  {
+   "hex": "#2E4FA3",
+   "name": "Indigo"
+  },
+  {
+   "hex": "#DCE8F2",
+   "name": "Frost"
+  },
+  {
+   "hex": "#D8D98A",
+   "name": "Lemongrass"
+  },
+  {
+   "hex": "#232428",
+   "name": "Obsidian"
+  }
+ ],
+ "google-pixel-10a": [
+  {
+   "hex": "#B9A8D9",
+   "name": "Lavender"
+  },
+  {
+   "hex": "#C93B54",
+   "name": "Berry"
+  },
+  {
+   "hex": "#C9CFC9",
+   "name": "Fog"
+  },
+  {
+   "hex": "#232428",
+   "name": "Obsidian"
+  }
+ ],
+ "google-pixel-8-pro": [
+  {
+   "hex": "#232428",
+   "name": "Obsidian"
+  },
+  {
+   "hex": "#EFE9DC",
+   "name": "Porcelain"
+  },
+  {
+   "hex": "#7FA8D0",
+   "name": "Bay"
+  },
+  {
+   "hex": "#BFE3CF",
+   "name": "Mint"
+  }
+ ],
+ "google-pixel-9": [
+  {
+   "hex": "#1F2937",
+   "name": "Obsidian"
+  },
+  {
+   "hex": "#F1EFEA",
+   "name": "Porcelain"
+  }
+ ],
+ "google-pixel-9a": [
+  {
+   "hex": "#2B2B2E",
+   "name": "Obsidian"
+  },
+  {
+   "hex": "#EFE9DC",
+   "name": "Porcelain"
+  },
+  {
+   "hex": "#E88CA0",
+   "name": "Peony"
+  },
+  {
+   "hex": "#9AA3D0",
+   "name": "Iris"
+  }
+ ],
+ "helio-s80": [
+  {
+   "hex": "#18181B",
+   "name": "Obsidian Black"
+  },
+  {
+   "hex": "#38BDF8",
+   "name": "Pearl Blue"
+  }
+ ],
+ "honor-200-5g": [
+  {
+   "hex": "#F1F5F9",
+   "name": "Moonlight White"
+  },
+  {
+   "hex": "#0F766E",
+   "name": "Emerald Green"
+  }
+ ],
+ "honor-400-5g": [
+  {
+   "hex": "#1E2023",
+   "name": "Midnight Black"
+  },
+  {
+   "hex": "#C9CCD1",
+   "name": "Meteor Silver"
+  },
+  {
+   "hex": "#D9B98A",
+   "name": "Desert Gold"
+  },
+  {
+   "hex": "#6E93B8",
+   "name": "Tidal Blue"
+  }
+ ],
+ "honor-400-lite-5g": [
+  {
+   "hex": "#3E6B5C",
+   "name": "Marrs Green"
+  },
+  {
+   "hex": "#232323",
+   "name": "Velvet Black"
+  },
+  {
+   "hex": "#8E9299",
+   "name": "Velvet Grey"
+  }
+ ],
+ "honor-magic-7-pro-5g": [
+  {
+   "hex": "#9AA0A6",
+   "name": "Lunar Shadow Grey"
+  },
+  {
+   "hex": "#A8C8E8",
+   "name": "Breeze Blue"
+  },
+  {
+   "hex": "#1A1A1A",
+   "name": "Black"
+  }
+ ],
+ "honor-x6c": [
+  {
+   "hex": "#17181A",
+   "name": "Midnight Black"
+  },
+  {
+   "hex": "#3AA6B9",
+   "name": "Ocean Cyan"
+  },
+  {
+   "hex": "#F2F3F4",
+   "name": "Moonlight White"
+  }
+ ],
+ "honor-x7c": [
+  {
+   "hex": "#17181A",
+   "name": "Midnight Black"
+  },
+  {
+   "hex": "#2E5A3D",
+   "name": "Forest Green"
+  },
+  {
+   "hex": "#F2F3F4",
+   "name": "Moonlight White"
+  }
+ ],
+ "honor-x8b": [
+  {
+   "hex": "#7BAF7B",
+   "name": "Glamorous Green"
+  },
+  {
+   "hex": "#C0C4C8",
+   "name": "Titanium Silver"
+  },
+  {
+   "hex": "#17181A",
+   "name": "Midnight Black"
+  }
+ ],
+ "honor-x9c-5g": [
+  {
+   "hex": "#8E7FA8",
+   "name": "Titanium Purple"
+  },
+  {
+   "hex": "#2B2B2E",
+   "name": "Titanium Black"
+  },
+  {
+   "hex": "#5FA8A0",
+   "name": "Jade Cyan"
+  }
+ ],
+ "honor-x9d-5g": [
+  {
+   "hex": "#7B3F2A",
+   "name": "Reddish Brown"
+  },
+  {
+   "hex": "#17181A",
+   "name": "Midnight Black"
+  },
+  {
+   "hex": "#D9B36C",
+   "name": "Sunrise Gold"
+  },
+  {
+   "hex": "#2E5A3D",
+   "name": "Forest Green"
+  }
+ ],
+ "huawei-mate-80-pro": [
+  {
+   "hex": "#1E2024",
+   "name": "Obsidian Black"
+  },
+  {
+   "hex": "#F4F5F5",
+   "name": "Snow White"
+  },
+  {
+   "hex": "#D9BE8C",
+   "name": "Dawn Gold"
+  },
+  {
+   "hex": "#4E6E5E",
+   "name": "Spruce Green"
+  }
+ ],
+ "huawei-nova-15-max": [
+  {
+   "hex": "#D9B48F",
+   "name": "Blush Gold"
+  },
+  {
+   "hex": "#6FA8B0",
+   "name": "Lake Cyan"
+  },
+  {
+   "hex": "#2A2520",
+   "name": "Golden Black"
+  }
+ ],
+ "huawei-pura-70": [
+  {
+   "hex": "#F8FAFC",
+   "name": "Snowy White"
+  },
+  {
+   "hex": "#1E293B",
+   "name": "Feather Black"
+  }
+ ],
+ "huawei-pura-80": [
+  {
+   "hex": "#D9C29A",
+   "name": "Frosted Gold"
+  },
+  {
+   "hex": "#F0EEE9",
+   "name": "Frosted White"
+  },
+  {
+   "hex": "#26272B",
+   "name": "Frosted Black"
+  },
+  {
+   "hex": "#7A9B7E",
+   "name": "Green"
+  }
+ ],
+ "infinix-gt-30-pro": [
+  {
+   "hex": "#26262B",
+   "name": "Dark Flare"
+  },
+  {
+   "hex": "#F4F6F7",
+   "name": "Blade White"
+  },
+  {
+   "hex": "#6B6F76",
+   "name": "Shadow Ash"
+  }
+ ],
+ "infinix-hot-50-pro-plus": [
+  {
+   "hex": "#64748B",
+   "name": "Titanium Grey"
+  },
+  {
+   "hex": "#8B5CF6",
+   "name": "Dreamy Purple"
+  }
+ ],
+ "infinix-hot-60-pro-plus": [
+  {
+   "hex": "#1C1C1E",
+   "name": "Sleek Black"
+  },
+  {
+   "hex": "#C2C7CC",
+   "name": "Titanium Silver"
+  },
+  {
+   "hex": "#E8A798",
+   "name": "Coral Tides"
+  },
+  {
+   "hex": "#B7A6D9",
+   "name": "Misty Violet"
+  },
+  {
+   "hex": "#F2D13D",
+   "name": "Sonic Yellow"
+  }
+ ],
+ "infinix-note-50-pro": [
+  {
+   "hex": "#9A9A98",
+   "name": "Titanium Grey"
+  },
+  {
+   "hex": "#7A6AA8",
+   "name": "Enchanted Purple"
+  },
+  {
+   "hex": "#2B2B2E",
+   "name": "Racing Edition"
+  },
+  {
+   "hex": "#1E2023",
+   "name": "Shadow Black"
+  }
+ ],
+ "infinix-note-50-pro-plus": [
+  {
+   "hex": "#8A8D91",
+   "name": "Titanium Grey"
+  },
+  {
+   "hex": "#9B8AC4",
+   "name": "Enchanted Purple"
+  },
+  {
+   "hex": "#D8D8D8",
+   "name": "Racing Edition"
+  }
+ ],
+ "iqoo-neo-10": [
+  {
+   "hex": "#B03A2E",
+   "name": "Inferno Red"
+  },
+  {
+   "hex": "#B9BCBE",
+   "name": "Titanium Chrome"
+  }
+ ],
+ "iqoo-neo-9-pro": [
+  {
+   "hex": "#B91C1C",
+   "name": "Fiery Red"
+  },
+  {
+   "hex": "#18181B",
+   "name": "Conqueror Black"
+  }
+ ],
+ "iqoo-z10-5g": [
+  {
+   "hex": "#D7DBDE",
+   "name": "Glacier Silver"
+  },
+  {
+   "hex": "#1D1F24",
+   "name": "Stellar Black"
+  }
+ ],
+ "iqoo-z11-turbo": [
+  {
+   "hex": "#8FB8D8",
+   "name": "Floating Light"
+  },
+  {
+   "hex": "#EFC3D0",
+   "name": "Halo Pink"
+  },
+  {
+   "hex": "#F2F4F5",
+   "name": "Sky White"
+  },
+  {
+   "hex": "#1B1D22",
+   "name": "Midnight Black"
+  }
+ ],
+ "itel-a80": [
+  {
+   "hex": "#232323",
+   "name": "Sandstone Black"
+  },
+  {
+   "hex": "#F4F6F7",
+   "name": "Glacier White"
+  },
+  {
+   "hex": "#5B8CC0",
+   "name": "Wave Blue"
+  }
+ ],
+ "itel-rs4": [
+  {
+   "hex": "#EDEFF0",
+   "name": "Silvery White"
+  },
+  {
+   "hex": "#D8C3A5",
+   "name": "Elegant Beige"
+  },
+  {
+   "hex": "#1C1C20",
+   "name": "Lurex Black"
+  }
+ ],
+ "itel-s24": [
+  {
+   "hex": "#F3EFE8",
+   "name": "Dawn White"
+  },
+  {
+   "hex": "#6FA8C9",
+   "name": "Coastline Blue"
+  },
+  {
+   "hex": "#1E2126",
+   "name": "Starry Black"
+  }
+ ],
+ "itel-s25-ultra": [
+  {
+   "hex": "#0284C7",
+   "name": "Komodo Ocean"
+  },
+  {
+   "hex": "#475569",
+   "name": "Meteor Titanium"
+  }
+ ],
+ "lava-agni-3": [
+  {
+   "hex": "#6366F1",
+   "name": "Heather Glass"
+  }
+ ],
+ "lg-wing-5g": [
+  {
+   "hex": "#374151",
+   "name": "Aurora Gray"
+  }
+ ],
+ "maximus-d7": [
+  {
+   "hex": "#1E3A8A",
+   "name": "Dark Blue"
+  }
+ ],
+ "motorola-edge-60-fusion": [
+  {
+   "hex": "#7C7F82",
+   "name": "Pantone Slipstream"
+  },
+  {
+   "hex": "#7FB8AD",
+   "name": "Pantone Amazonite"
+  },
+  {
+   "hex": "#E8C4CC",
+   "name": "Pantone Zephyr"
+  },
+  {
+   "hex": "#2E6E8E",
+   "name": "Pantone Mykonos Blue"
+  }
+ ],
+ "motorola-edge-60-pro": [
+  {
+   "hex": "#5A5E5A",
+   "name": "Pantone Shadow"
+  },
+  {
+   "hex": "#2F5FB3",
+   "name": "Pantone Dazzling Blue"
+  },
+  {
+   "hex": "#6E3B5E",
+   "name": "Pantone Sparkling Grape"
+  }
+ ],
+ "motorola-moto-g06-power": [
+  {
+   "hex": "#8A7B5C",
+   "name": "Pantone Laurel Oak"
+  },
+  {
+   "hex": "#4A5D8A",
+   "name": "Pantone Tapestry"
+  },
+  {
+   "hex": "#9DBE8C",
+   "name": "Pantone Tendril"
+  }
+ ],
+ "motorola-moto-g85-5g": [
+  {
+   "hex": "#6B7250",
+   "name": "Olive Green"
+  },
+  {
+   "hex": "#2C4A8A",
+   "name": "Cobalt Blue"
+  },
+  {
+   "hex": "#7A7D80",
+   "name": "Urban Grey"
+  }
+ ],
+ "nokia-3210-4g": [
+  {
+   "hex": "#2E7FB8",
+   "name": "Scuba Blue"
+  },
+  {
+   "hex": "#D4AF37",
+   "name": "Y2K Gold"
+  },
+  {
+   "hex": "#232426",
+   "name": "Grunge Black"
+  }
+ ],
+ "nokia-3310-3g": [
+  {
+   "hex": "#DC2626",
+   "name": "Warm Red"
+  },
+  {
+   "hex": "#334155",
+   "name": "Charcoal"
+  }
+ ],
+ "nokia-c12-pro": [
+  {
+   "hex": "#14555E",
+   "name": "Dark Cyan"
+  },
+  {
+   "hex": "#3A3D40",
+   "name": "Charcoal"
+  },
+  {
+   "hex": "#C4E6D4",
+   "name": "Light Mint"
+  }
+ ],
+ "nokia-g42-5g": [
+  {
+   "hex": "#7E22CE",
+   "name": "So Purple"
+  },
+  {
+   "hex": "#64748B",
+   "name": "So Grey"
+  }
+ ],
+ "nothing-cmf-phone-1": [
+  {
+   "hex": "#1A1A1A",
+   "name": "Black"
+  },
+  {
+   "hex": "#E86A17",
+   "name": "Orange"
+  },
+  {
+   "hex": "#B9D8B4",
+   "name": "Light Green"
+  },
+  {
+   "hex": "#3B6EA5",
+   "name": "Blue"
+  }
+ ],
+ "nothing-phone-3a": [
+  {
+   "hex": "#1C1C1E",
+   "name": "Black"
+  },
+  {
+   "hex": "#F2F2F0",
+   "name": "White"
+  },
+  {
+   "hex": "#5B7FA6",
+   "name": "Blue"
+  }
+ ],
+ "nothing-phone-3a-pro": [
+  {
+   "hex": "#1A1A1C",
+   "name": "Black"
+  },
+  {
+   "hex": "#9AA0A3",
+   "name": "Gray"
+  }
+ ],
+ "nothing-phone-4a": [
+  {
+   "hex": "#F2F2F0",
+   "name": "White"
+  },
+  {
+   "hex": "#1A1A1C",
+   "name": "Black"
+  },
+  {
+   "hex": "#7FA8C9",
+   "name": "Blue"
+  },
+  {
+   "hex": "#E8A9BE",
+   "name": "Pink"
+  }
+ ],
+ "oneplus-12-5g": [
+  {
+   "hex": "#3E7C5B",
+   "name": "Flowy Emerald"
+  },
+  {
+   "hex": "#212124",
+   "name": "Silky Black"
+  },
+  {
+   "hex": "#EFF2F3",
+   "name": "Glacial White"
+  }
+ ],
+ "oneplus-13": [
+  {
+   "hex": "#F0EFEA",
+   "name": "Arctic Dawn"
+  },
+  {
+   "hex": "#1E2023",
+   "name": "Black Eclipse"
+  },
+  {
+   "hex": "#24344E",
+   "name": "Midnight Ocean"
+  }
+ ],
+ "oneplus-13s-5g": [
+  {
+   "hex": "#9DB8A4",
+   "name": "Green Silk"
+  },
+  {
+   "hex": "#1E1E20",
+   "name": "Black Velvet"
+  },
+  {
+   "hex": "#EFC3D3",
+   "name": "Pink Satin"
+  }
+ ],
+ "oneplus-7-pro": [
+  {
+   "hex": "#1D4ED8",
+   "name": "Nebula Blue"
+  },
+  {
+   "hex": "#4B5563",
+   "name": "Mirror Gray"
+  }
+ ],
+ "oneplus-nord-4-5g": [
+  {
+   "hex": "#1E2126",
+   "name": "Obsidian Midnight"
+  },
+  {
+   "hex": "#C9CDD2",
+   "name": "Mercurial Silver"
+  },
+  {
+   "hex": "#7FA98C",
+   "name": "Oasis Green"
+  }
+ ],
+ "oneplus-nord-5": [
+  {
+   "hex": "#B9D2DE",
+   "name": "Dry Ice"
+  },
+  {
+   "hex": "#D8C6A5",
+   "name": "Marble Sands"
+  },
+  {
+   "hex": "#4A4D52",
+   "name": "Phantom Grey"
+  }
+ ],
+ "oneplus-nord-ce4-5g": [
+  {
+   "hex": "#A8C3A0",
+   "name": "Celadon Marble"
+  },
+  {
+   "hex": "#3A3F44",
+   "name": "Dark Chrome"
+  }
+ ],
+ "oneplus-nord-ce4-lite-5g": [
+  {
+   "hex": "#D0D4D8",
+   "name": "Super Silver"
+  },
+  {
+   "hex": "#2E7FC2",
+   "name": "Mega Blue"
+  }
+ ],
+ "oneplus-nord-ce5-5g": [
+  {
+   "hex": "#E8E4DC",
+   "name": "Marble Mist"
+  },
+  {
+   "hex": "#1B1B1D",
+   "name": "Black Infinity"
+  },
+  {
+   "hex": "#3E6FB0",
+   "name": "Nexus Blue"
+  }
+ ],
+ "oppo-a3x": [
+  {
+   "hex": "#7A1F2B",
+   "name": "Nebula Red"
+  },
+  {
+   "hex": "#2E6DA4",
+   "name": "Ocean Blue"
+  },
+  {
+   "hex": "#8E7CC3",
+   "name": "Starry Purple"
+  }
+ ],
+ "oppo-a5-pro": [
+  {
+   "hex": "#F2C4CE",
+   "name": "Flower Pink"
+  },
+  {
+   "hex": "#6F4E37",
+   "name": "Mocha Brown"
+  }
+ ],
+ "oppo-a60": [
+  {
+   "hex": "#3B2A5A",
+   "name": "Midnight Purple"
+  },
+  {
+   "hex": "#7FB3D5",
+   "name": "Ripple Blue"
+  }
+ ],
+ "oppo-reno12-f-5g": [
+  {
+   "hex": "#6B7C4F",
+   "name": "Olive Green"
+  },
+  {
+   "hex": "#E67E22",
+   "name": "Amber Orange"
+  }
+ ],
+ "oppo-reno13-5g": [
+  {
+   "hex": "#F0EEEA",
+   "name": "Plume White"
+  },
+  {
+   "hex": "#7FA8C9",
+   "name": "Luminous Blue"
+  }
+ ],
+ "oppo-reno13-f": [
+  {
+   "hex": "#5A5A5A",
+   "name": "Graphite Grey"
+  },
+  {
+   "hex": "#A9CCE3",
+   "name": "Skyline Blue"
+  },
+  {
+   "hex": "#C3A6D9",
+   "name": "Plume Purple"
+  }
+ ],
+ "oppo-reno14-5g": [
+  {
+   "hex": "#F4F6F7",
+   "name": "Opal White"
+  },
+  {
+   "hex": "#7FB069",
+   "name": "Luminous Green"
+  }
+ ],
+ "poco-pocophone-f1": [
+  {
+   "hex": "#1F2937",
+   "name": "Graphite Black"
+  },
+  {
+   "hex": "#3B82F6",
+   "name": "Steel Blue"
+  }
+ ],
+ "poco-x7-pro": [
+  {
+   "hex": "#FACC15",
+   "name": "POCO Yellow"
+  },
+  {
+   "hex": "#18181B",
+   "name": "Obsidian Black"
+  }
+ ],
+ "realme-12-4g": [
+  {
+   "hex": "#C0C6CE",
+   "name": "Skyline Silver"
+  },
+  {
+   "hex": "#4A7C59",
+   "name": "Pioneer Green"
+  }
+ ],
+ "realme-14-5g": [
+  {
+   "hex": "#C8CCD0",
+   "name": "Mecha Silver"
+  },
+  {
+   "hex": "#6E6259",
+   "name": "Storm Titanium"
+  },
+  {
+   "hex": "#E8A0BF",
+   "name": "Warrior Pink"
+  }
+ ],
+ "realme-14-pro-5g": [
+  {
+   "hex": "#F1EEE8",
+   "name": "Pearl White"
+  },
+  {
+   "hex": "#E8A0B4",
+   "name": "Jaipur Pink"
+  },
+  {
+   "hex": "#6E6E6E",
+   "name": "Suede Grey"
+  }
+ ],
+ "realme-c61": [
+  {
+   "hex": "#D4AF37",
+   "name": "Sparkle Gold"
+  },
+  {
+   "hex": "#1E4D3B",
+   "name": "Dark Green"
+  }
+ ],
+ "realme-c65": [
+  {
+   "hex": "#9B8EC4",
+   "name": "Starlight Purple"
+  },
+  {
+   "hex": "#1C1C1E",
+   "name": "Starlight Black"
+  }
+ ],
+ "realme-c75": [
+  {
+   "hex": "#E3C565",
+   "name": "Lightning Gold"
+  },
+  {
+   "hex": "#232323",
+   "name": "Storm Black"
+  }
+ ],
+ "realme-gt-6": [
+  {
+   "hex": "#D5D8DC",
+   "name": "Fluid Silver"
+  },
+  {
+   "hex": "#5D8A66",
+   "name": "Razor Green"
+  }
+ ],
+ "redmi-turbo-4": [
+  {
+   "hex": "#18181B",
+   "name": "Shadow Black"
+  },
+  {
+   "hex": "#93C5FD",
+   "name": "Ice Blue"
+  }
+ ],
+ "samsung-galaxy-a06": [
+  {
+   "hex": "#1C1C1E",
+   "name": "Black"
+  },
+  {
+   "hex": "#A9C6DE",
+   "name": "Light Blue"
+  },
+  {
+   "hex": "#D9B98A",
+   "name": "Gold"
+  },
+  {
+   "hex": "#B5D3B0",
+   "name": "Light Green"
+  }
+ ],
+ "samsung-galaxy-a07": [
+  {
+   "hex": "#1C1C1E",
+   "name": "Black"
+  },
+  {
+   "hex": "#C9BEE3",
+   "name": "Light Violet"
+  },
+  {
+   "hex": "#3E6B4F",
+   "name": "Green"
+  }
+ ],
+ "samsung-galaxy-a15-5g": [
+  {
+   "hex": "#232A35",
+   "name": "Blue Black"
+  },
+  {
+   "hex": "#A9C6DE",
+   "name": "Light Blue"
+  }
+ ],
+ "samsung-galaxy-a17-5g": [
+  {
+   "hex": "#1C1C1E",
+   "name": "Black"
+  },
+  {
+   "hex": "#8A8D91",
+   "name": "Gray"
+  },
+  {
+   "hex": "#A9C6DE",
+   "name": "Light Blue"
+  }
+ ],
+ "samsung-galaxy-a25-5g": [
+  {
+   "hex": "#1E2023",
+   "name": "Brave Black"
+  },
+  {
+   "hex": "#F2D06B",
+   "name": "Personality Yellow"
+  },
+  {
+   "hex": "#7FA8C9",
+   "name": "Fantasy Blue"
+  },
+  {
+   "hex": "#3E6FA3",
+   "name": "Optimistic Blue"
+  }
+ ],
+ "samsung-galaxy-a26-5g": [
+  {
+   "hex": "#1C1C1E",
+   "name": "Black"
+  },
+  {
+   "hex": "#F2F2F0",
+   "name": "White"
+  },
+  {
+   "hex": "#A8D8C8",
+   "name": "Mint"
+  },
+  {
+   "hex": "#F2C4B0",
+   "name": "Peach Pink"
+  }
+ ],
+ "samsung-galaxy-a35-5g": [
+  {
+   "hex": "#B9D2DE",
+   "name": "Awesome Iceblue"
+  },
+  {
+   "hex": "#C3B2DB",
+   "name": "Awesome Lilac"
+  },
+  {
+   "hex": "#F2E28A",
+   "name": "Awesome Lemon"
+  },
+  {
+   "hex": "#2E3A5C",
+   "name": "Awesome Navy"
+  }
+ ],
+ "samsung-galaxy-a36-5g": [
+  {
+   "hex": "#C5B8E0",
+   "name": "Awesome Lavender"
+  },
+  {
+   "hex": "#1C1C1E",
+   "name": "Awesome Black"
+  },
+  {
+   "hex": "#F2F2F0",
+   "name": "Awesome White"
+  },
+  {
+   "hex": "#C4D66D",
+   "name": "Awesome Lime"
+  }
+ ],
+ "samsung-galaxy-a56-5g": [
+  {
+   "hex": "#3A3D42",
+   "name": "Awesome Graphite"
+  },
+  {
+   "hex": "#D3D6DA",
+   "name": "Awesome Lightgray"
+  },
+  {
+   "hex": "#6B7256",
+   "name": "Awesome Olive"
+  },
+  {
+   "hex": "#E8B4C4",
+   "name": "Awesome Pink"
+  }
+ ],
+ "samsung-galaxy-note-20-ultra": [
+  {
+   "hex": "#A98A78",
+   "name": "Mystic Bronze"
+  },
+  {
+   "hex": "#1F2937",
+   "name": "Mystic Black"
+  }
+ ],
+ "samsung-galaxy-s10": [
+  {
+   "hex": "#18181B",
+   "name": "Prism Black"
+  },
+  {
+   "hex": "#F1F5F9",
+   "name": "Prism White"
+  }
+ ],
+ "samsung-galaxy-s24": [
+  {
+   "hex": "#232323",
+   "name": "Onyx Black"
+  },
+  {
+   "hex": "#B8BABD",
+   "name": "Marble Grey"
+  },
+  {
+   "hex": "#6E5A8E",
+   "name": "Cobalt Violet"
+  },
+  {
+   "hex": "#E8C85A",
+   "name": "Amber Yellow"
+  }
+ ],
+ "samsung-galaxy-s24-fe": [
+  {
+   "hex": "#8FAEC9",
+   "name": "Blue"
+  },
+  {
+   "hex": "#3A3D42",
+   "name": "Graphite"
+  },
+  {
+   "hex": "#A8ABB0",
+   "name": "Gray"
+  },
+  {
+   "hex": "#A8D8C0",
+   "name": "Mint"
+  },
+  {
+   "hex": "#F2E28A",
+   "name": "Yellow"
+  }
+ ],
+ "samsung-galaxy-s25": [
+  {
+   "hex": "#B9D2DE",
+   "name": "Icyblue"
+  },
+  {
+   "hex": "#A8D8C0",
+   "name": "Mint"
+  },
+  {
+   "hex": "#2E3A5C",
+   "name": "Navy"
+  },
+  {
+   "hex": "#C9CCD1",
+   "name": "Silver Shadow"
+  }
+ ],
+ "samsung-galaxy-s25-fe": [
+  {
+   "hex": "#2E3A5C",
+   "name": "Navy"
+  },
+  {
+   "hex": "#1A1A1E",
+   "name": "Jetblack"
+  },
+  {
+   "hex": "#B8CFE8",
+   "name": "Icyblue"
+  },
+  {
+   "hex": "#F2F2F0",
+   "name": "White"
+  }
+ ],
+ "samsung-galaxy-z-flip-7": [
+  {
+   "hex": "#2C3E6B",
+   "name": "Blue Shadow"
+  },
+  {
+   "hex": "#1A1A1E",
+   "name": "Jetblack"
+  },
+  {
+   "hex": "#E8544A",
+   "name": "Coralred"
+  },
+  {
+   "hex": "#BFE3D0",
+   "name": "Mint"
+  }
+ ],
+ "sony-xperia-1-vi": [
+  {
+   "hex": "#18181B",
+   "name": "Black"
+  },
+  {
+   "hex": "#4D7C0F",
+   "name": "Khaki Green"
+  }
+ ],
+ "symphony-innova-10": [
+  {
+   "hex": "#8FC1E3",
+   "name": "Mirror Sky Blue"
+  },
+  {
+   "hex": "#C4DFF0",
+   "name": "Icy Blue"
+  },
+  {
+   "hex": "#6B5B8E",
+   "name": "Shadow Purple"
+  },
+  {
+   "hex": "#7FC8A9",
+   "name": "Aurora Green"
+  }
+ ],
+ "symphony-innova-20": [
+  {
+   "hex": "#7C9CC4",
+   "name": "Orchid Blue"
+  },
+  {
+   "hex": "#D9B36A",
+   "name": "Sunshine Gold"
+  },
+  {
+   "hex": "#F4F1EA",
+   "name": "Pearl White"
+  }
+ ],
+ "symphony-innova-30": [
+  {
+   "hex": "#CBD5E1",
+   "name": "Mirror Silver"
+  },
+  {
+   "hex": "#14532D",
+   "name": "Space Green"
+  }
+ ],
+ "symphony-z60": [
+  {
+   "hex": "#1F2124",
+   "name": "Carbon Black"
+  },
+  {
+   "hex": "#B9D9A8",
+   "name": "Honeydew Green"
+  },
+  {
+   "hex": "#2E7D5B",
+   "name": "Intense Green"
+  },
+  {
+   "hex": "#A9CBE8",
+   "name": "Frost Blue"
+  }
+ ],
+ "symphony-z70": [
+  {
+   "hex": "#15803D",
+   "name": "Reflective Green"
+  },
+  {
+   "hex": "#0284C7",
+   "name": "Honey Blue"
+  }
+ ],
+ "tecno-camon-40": [
+  {
+   "hex": "#2E7D6B",
+   "name": "Emerald Lake Green"
+  },
+  {
+   "hex": "#1B1E24",
+   "name": "Galaxy Black"
+  },
+  {
+   "hex": "#EFF4F6",
+   "name": "Glacier White"
+  },
+  {
+   "hex": "#7FC8A9",
+   "name": "Emerald Glow Green"
+  }
+ ],
+ "tecno-camon-40-pro": [
+  {
+   "hex": "#1F7A6D",
+   "name": "Emerald Lake Green"
+  },
+  {
+   "hex": "#23262B",
+   "name": "Galaxy Black"
+  },
+  {
+   "hex": "#EEF1F2",
+   "name": "Glacier White"
+  }
+ ],
+ "tecno-pova-7-pro-5g": [
+  {
+   "hex": "#1A1A1E",
+   "name": "Geek Black"
+  },
+  {
+   "hex": "#8A8D91",
+   "name": "Dynamic Grey"
+  },
+  {
+   "hex": "#7FD8C9",
+   "name": "Neon Cyan"
+  }
+ ],
+ "tecno-spark-40-pro-plus": [
+  {
+   "hex": "#1B1B22",
+   "name": "Nebula Black"
+  },
+  {
+   "hex": "#F2F0EB",
+   "name": "Aurora White"
+  },
+  {
+   "hex": "#B8B4AC",
+   "name": "Moon Titanium"
+  },
+  {
+   "hex": "#5F7A68",
+   "name": "Tundra Green"
+  }
+ ],
+ "vivo-v40-lite": [
+  {
+   "hex": "#8A6A52",
+   "name": "Classy Brown"
+  },
+  {
+   "hex": "#F0EBE3",
+   "name": "Dreamy White"
+  }
+ ],
+ "vivo-v50-5g": [
+  {
+   "hex": "#A63A50",
+   "name": "Rose Red"
+  },
+  {
+   "hex": "#9A9A98",
+   "name": "Titanium Grey"
+  },
+  {
+   "hex": "#2B3555",
+   "name": "Starry Night"
+  }
+ ],
+ "vivo-v50-lite-4g": [
+  {
+   "hex": "#1E2026",
+   "name": "Phantom Black"
+  },
+  {
+   "hex": "#D9C29A",
+   "name": "Titanium Gold"
+  }
+ ],
+ "vivo-x200-5g": [
+  {
+   "hex": "#23262B",
+   "name": "Carbon Black"
+  },
+  {
+   "hex": "#9A9DA3",
+   "name": "Titanium Grey"
+  },
+  {
+   "hex": "#EFEFEA",
+   "name": "Moonlight White"
+  },
+  {
+   "hex": "#3A5F8A",
+   "name": "Sapphire Blue"
+  }
+ ],
+ "vivo-x200-pro-5g": [
+  {
+   "hex": "#23262B",
+   "name": "Carbon Black"
+  },
+  {
+   "hex": "#9A9DA3",
+   "name": "Titanium Grey"
+  },
+  {
+   "hex": "#EFEFEA",
+   "name": "Moonlight White"
+  },
+  {
+   "hex": "#3A5F8A",
+   "name": "Sapphire Blue"
+  }
+ ],
+ "vivo-y04": [
+  {
+   "hex": "#D9C29A",
+   "name": "Titanium Gold"
+  },
+  {
+   "hex": "#2F4F3E",
+   "name": "Dark Green"
+  }
+ ],
+ "vivo-y19s": [
+  {
+   "hex": "#D8D9DB",
+   "name": "Pearl Silver"
+  },
+  {
+   "hex": "#1E2026",
+   "name": "Glossy Black"
+  },
+  {
+   "hex": "#A9C9E2",
+   "name": "Glacier Blue"
+  }
+ ],
+ "vivo-y29": [
+  {
+   "hex": "#6B4A35",
+   "name": "Nobel Brown"
+  },
+  {
+   "hex": "#F2EFE9",
+   "name": "Elegant White"
+  }
+ ],
+ "walton-nexg-n6": [
+  {
+   "hex": "#5FA8A0",
+   "name": "Bluish Green"
+  },
+  {
+   "hex": "#A9B4B8",
+   "name": "Sky Grey"
+  }
+ ],
+ "walton-nexg-n9": [
+  {
+   "hex": "#17181C",
+   "name": "Mirror Black"
+  },
+  {
+   "hex": "#EFF1F2",
+   "name": "Chrome White"
+  },
+  {
+   "hex": "#3FA7B8",
+   "name": "Mystic Cyan"
+  }
+ ],
+ "walton-orbit-y70": [
+  {
+   "hex": "#0E7490",
+   "name": "Deep Cyan"
+  },
+  {
+   "hex": "#1E293B",
+   "name": "Graphite Black"
+  }
+ ],
+ "walton-orbit-y72": [
+  {
+   "hex": "#1E2024",
+   "name": "Lunar Black"
+  },
+  {
+   "hex": "#7FB2D9",
+   "name": "Arctic Blue"
+  },
+  {
+   "hex": "#8B7D74",
+   "name": "Ember Ash"
+  }
+ ],
+ "walton-primo-zx4": [
+  {
+   "hex": "#1E293B",
+   "name": "Aurora Black"
+  }
+ ],
+ "xiaomi-15": [
+  {
+   "hex": "#23262B",
+   "name": "Black"
+  },
+  {
+   "hex": "#F2F2F0",
+   "name": "White"
+  },
+  {
+   "hex": "#C9CCD1",
+   "name": "Liquid Silver"
+  },
+  {
+   "hex": "#6E8B74",
+   "name": "Green"
+  },
+  {
+   "hex": "#C5B3D9",
+   "name": "Lilac"
+  }
+ ],
+ "xiaomi-15t": [
+  {
+   "hex": "#23262B",
+   "name": "Black"
+  },
+  {
+   "hex": "#8A8F98",
+   "name": "Gray"
+  },
+  {
+   "hex": "#D9A08F",
+   "name": "Rose Gold"
+  }
+ ],
+ "xiaomi-poco-c71": [
+  {
+   "hex": "#1E2026",
+   "name": "Power Black"
+  },
+  {
+   "hex": "#8FB6D9",
+   "name": "Cool Blue"
+  },
+  {
+   "hex": "#D9B87A",
+   "name": "Desert Gold"
+  }
+ ],
+ "xiaomi-poco-f6": [
+  {
+   "hex": "#23262B",
+   "name": "Black"
+  },
+  {
+   "hex": "#7FA88F",
+   "name": "Green"
+  },
+  {
+   "hex": "#B0A89C",
+   "name": "Titanium"
+  }
+ ],
+ "xiaomi-poco-f7": [
+  {
+   "hex": "#1E2026",
+   "name": "Phantom Black"
+  },
+  {
+   "hex": "#F2F2F0",
+   "name": "Frost White"
+  },
+  {
+   "hex": "#C9CCD1",
+   "name": "Cyber Silver"
+  }
+ ],
+ "xiaomi-poco-m7-5g": [
+  {
+   "hex": "#4A7FB5",
+   "name": "Ocean Blue"
+  },
+  {
+   "hex": "#23262B",
+   "name": "Satin Black"
+  },
+  {
+   "hex": "#A8D8BE",
+   "name": "Mint Green"
+  }
+ ],
+ "xiaomi-poco-x6-pro": [
+  {
+   "hex": "#1E2026",
+   "name": "Spectre Black"
+  },
+  {
+   "hex": "#7A7F88",
+   "name": "Racing Grey"
+  },
+  {
+   "hex": "#F5C518",
+   "name": "Poco Yellow"
+  }
+ ],
+ "xiaomi-poco-x7": [
+  {
+   "hex": "#C9CCD1",
+   "name": "Cosmic Silver"
+  },
+  {
+   "hex": "#9CC4AE",
+   "name": "Glacier Green"
+  },
+  {
+   "hex": "#F5C518",
+   "name": "Poco Yellow"
+  }
+ ],
+ "xiaomi-redmi-13": [
+  {
+   "hex": "#1E2026",
+   "name": "Midnight Black"
+  },
+  {
+   "hex": "#D9C29A",
+   "name": "Sandy Gold"
+  },
+  {
+   "hex": "#F0D3D8",
+   "name": "Pearl Pink"
+  },
+  {
+   "hex": "#7FB0D6",
+   "name": "Ocean Blue"
+  }
+ ],
+ "xiaomi-redmi-15c": [
+  {
+   "hex": "#A8C4E0",
+   "name": "Moonlight Blue"
+  },
+  {
+   "hex": "#B8DCC8",
+   "name": "Mint Green"
+  },
+  {
+   "hex": "#3A3F47",
+   "name": "Midnight Gray"
+  },
+  {
+   "hex": "#E89A5A",
+   "name": "Twilight Orange"
+  }
+ ],
+ "xiaomi-redmi-note-14": [
+  {
+   "hex": "#1E2023",
+   "name": "Midnight Black"
+  },
+  {
+   "hex": "#B8A9CC",
+   "name": "Mist Purple"
+  },
+  {
+   "hex": "#3E6FA3",
+   "name": "Ocean Blue"
+  },
+  {
+   "hex": "#A9C46B",
+   "name": "Lime Green"
+  }
+ ],
+ "xiaomi-redmi-note-14-pro-plus-5g": [
+  {
+   "hex": "#B9A8D6",
+   "name": "Lavender Purple"
+  },
+  {
+   "hex": "#A9C6DE",
+   "name": "Frost Blue"
+  },
+  {
+   "hex": "#1E2026",
+   "name": "Midnight Black"
+  }
+ ],
+ "xiaomi-redmi-note-15-5g": [
+  {
+   "hex": "#23262B",
+   "name": "Black"
+  },
+  {
+   "hex": "#A9C9E2",
+   "name": "Glacier Blue"
+  },
+  {
+   "hex": "#C4B8DC",
+   "name": "Mist Purple"
+  }
+ ],
+ "zte-nubia-redmagic-9-pro": [
+  {
+   "hex": "#18181B",
+   "name": "Sleet Black"
+  },
+  {
+   "hex": "#334155",
+   "name": "Cyclone Transparent"
+  }
+ ]
+}
