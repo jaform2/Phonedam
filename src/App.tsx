@@ -1,5 +1,5 @@
-import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { AdminDashboardView } from './components/admin/AdminDashboardView';
+import React, { Suspense, lazy, useEffect, useMemo, useRef, useState } from 'react';
+const AdminDashboardView = lazy(() => import('./components/admin/AdminDashboardView').then((m) => ({ default: m.AdminDashboardView })));
 import { BrandStrip } from './components/BrandStrip';
 import { CompareDock } from './components/CompareDock';
 import { CompareView } from './components/CompareView';
@@ -28,6 +28,7 @@ import {
   loadImportedPhonesFromStorage,
   saveImportedPhonesToStorage,
 } from './utils/catalogStorage';
+import { applySeo, brandPath, phoneJsonLd, phonePath, routePath, slugify } from './utils/seo';
 
 const REVIEWS_STORAGE_KEY = 'phonedambd_user_reviews';
 
@@ -48,26 +49,37 @@ const INITIAL_FILTERS: CatalogFilters = {
   sortBy: 'latest',
 };
 
+function parsePath(pathname: string): { route: ViewRoute; phoneSlug?: string; brandSlug?: string } {
+  const path = pathname.toLowerCase().replace(/\/$/, '') || '/';
+  if (path === '/admin') return { route: 'admin' };
+  if (path === '/phones') return { route: 'phones' };
+  if (path === '/compare') return { route: 'compare' };
+  if (path === '/reviews') return { route: 'reviews' };
+  if (path === '/news') return { route: 'news' };
+  if (path === '/guides') return { route: 'guides' };
+  const phone = path.match(/^\/phone\/(.+)-price-in-bangladesh$/);
+  if (phone) return { route: 'detail', phoneSlug: phone[1] };
+  const brand = path.match(/^\/brand\/(.+)-mobile-price-in-bangladesh$/);
+  if (brand) return { route: 'phones', brandSlug: brand[1] };
+  return { route: 'home' };
+}
+
 function resolveInitialRoute(): ViewRoute {
   if (typeof window === 'undefined') return 'home';
-  const hash = window.location.hash.toLowerCase();
-  const path = window.location.pathname.toLowerCase();
-  if (hash === '#admin' || path === '/admin' || path.endsWith('/admin')) {
-    return 'admin';
-  }
-  return 'home';
+  if (window.location.hash.toLowerCase() === '#admin') return 'admin';
+  return parsePath(window.location.pathname).route;
 }
 
 function AppContent() {
   const { user } = useAuth();
   const [route, setRoute] = useState<ViewRoute>(resolveInitialRoute);
-  const [selectedPhoneId, setSelectedPhoneId] = useState<string>(DEMO_PHONES[0].id);
+  const [selectedPhoneId, setSelectedPhoneId] = useState<string>(() => { const s = typeof window !== 'undefined' ? parsePath(window.location.pathname).phoneSlug : undefined; return DEMO_PHONES.find((p) => p.slug === s || p.id === s)?.id ?? DEMO_PHONES[0].id; });
   const [compareIds, setCompareIds] = useState<string[]>([
     'samsung-galaxy-a55-5g',
     'xiaomi-redmi-note-14-pro',
   ]);
   const [homeBrandFilter, setHomeBrandFilter] = useState<string>('');
-  const [filters, setFilters] = useState<CatalogFilters>(INITIAL_FILTERS);
+  const [filters, setFilters] = useState<CatalogFilters>(() => { if (typeof window === 'undefined') return INITIAL_FILTERS; const parsed = parsePath(window.location.pathname); const brand = parsed.brandSlug ? DEMO_PHONES.find((p) => slugify(p.brand) === parsed.brandSlug)?.brand ?? '' : ''; const q = new URLSearchParams(window.location.search).get('q') ?? ''; return { ...INITIAL_FILTERS, brand, query: q }; });
 
   // Sync URL hash for #admin route navigation
   useEffect(() => {
@@ -81,6 +93,23 @@ function AppContent() {
     window.addEventListener('hashchange', handleHashChange);
     return () => window.removeEventListener('hashchange', handleHashChange);
   }, [route]);
+
+  useEffect(() => {
+    const onPop = () => {
+      const parsed = parsePath(window.location.pathname);
+      setRoute(parsed.route);
+      if (parsed.phoneSlug) {
+        const found = DEMO_PHONES.find((p) => p.slug === parsed.phoneSlug || p.id === parsed.phoneSlug);
+        if (found) setSelectedPhoneId(found.id);
+      }
+      if (parsed.brandSlug) {
+        const brand = DEMO_PHONES.find((p) => slugify(p.brand) === parsed.brandSlug)?.brand ?? '';
+        setFilters({ ...INITIAL_FILTERS, brand });
+      }
+    };
+    window.addEventListener('popstate', onPop);
+    return () => window.removeEventListener('popstate', onPop);
+  }, []);
 
   // Persistent local IndexedDB imports (preserved from catalog system)
   const [importedPhones, setImportedPhones] = useState<Phone[]>([]);
@@ -199,23 +228,19 @@ function AppContent() {
     }
   }, [userReviews]);
 
-  const navigateTo = (nextRoute: ViewRoute) => {
+  const navigateTo = (nextRoute: ViewRoute, pathOverride?: string) => {
     setRoute(nextRoute);
     if (typeof window !== 'undefined') {
-      if (nextRoute === 'admin') {
-        if (window.location.hash !== '#admin') {
-          window.history.replaceState(null, '', '#admin');
-        }
-      } else if (window.location.hash === '#admin') {
-        window.history.replaceState(null, '', window.location.pathname || '/');
-      }
+      const path = pathOverride ?? routePath(nextRoute);
+      if (window.location.pathname !== path) window.history.pushState(null, '', path);
     }
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
   const handleSelectPhone = (phoneId: string) => {
     setSelectedPhoneId(phoneId);
-    navigateTo('detail');
+    const phone = catalogPhones.find((p) => p.id === phoneId);
+    navigateTo('detail', phone ? phonePath(phone) : undefined);
   };
 
   const handleSearchSubmit = (query: string) => {
@@ -298,7 +323,7 @@ function AppContent() {
       ...INITIAL_FILTERS,
       brand,
     });
-    navigateTo('phones');
+    navigateTo('phones', brandPath(brand));
   };
 
   // Admin Firestore handlers
@@ -336,6 +361,34 @@ function AppContent() {
   const comparePhones = compareIds
     .map((id) => catalogPhones.find((p) => p.id === id))
     .filter((p): p is NonNullable<typeof p> => Boolean(p));
+
+  useEffect(() => {
+    if (route === 'detail' && activePhone) {
+      const name = `${activePhone.brand} ${activePhone.model}`;
+      applySeo({
+        title: `${name} Price in Bangladesh 2026, Full Specs | PhoneDam BD`,
+        description: `${name} price in Bangladesh, official and unofficial price, full specifications, camera, battery and comparison on PhoneDam BD.`,
+        path: phonePath(activePhone), image: activePhone.image, jsonLd: phoneJsonLd(activePhone),
+      });
+    } else if (route === 'phones' && filters.brand) {
+      applySeo({
+        title: `${filters.brand} Mobile Price in Bangladesh 2026 | PhoneDam BD`,
+        description: `All ${filters.brand} mobile phones with latest price in Bangladesh, specifications, filters and comparisons.`,
+        path: brandPath(filters.brand),
+      });
+    } else {
+      const titles: Record<string, string> = {
+        home: 'PhoneDam BD — Mobile Phone Prices & Specifications in Bangladesh',
+        phones: 'All Mobile Phones Price in Bangladesh 2026 | PhoneDam BD',
+        compare: 'Compare Mobile Phones in Bangladesh | PhoneDam BD',
+        reviews: 'Mobile Phone Reviews in Bangladesh | PhoneDam BD',
+        news: 'Mobile News Bangladesh | PhoneDam BD',
+        guides: 'Mobile Buying Guides Bangladesh | PhoneDam BD',
+        admin: 'Admin | PhoneDam BD',
+      };
+      applySeo({ title: titles[route] ?? titles.home, description: 'Mobile phone prices, full specifications, comparisons, reviews and buying guides in Bangladesh in Bangla and English.', path: routePath(route) });
+    }
+  }, [route, activePhone, filters.brand]);
 
   return (
     <div className="min-h-screen flex flex-col bg-slate-50 text-slate-900">
@@ -423,6 +476,7 @@ function AppContent() {
         {route === 'guides' && <NewsAndGuidesView key="guides-tab" initialTab="guides" />}
 
         {route === 'admin' && (
+          <Suspense fallback={<div className="p-8 text-center">Loading…</div>}>
           <AdminDashboardView
             phones={catalogPhones}
             deletedDemoPhones={deletedDemoPhones}
@@ -433,6 +487,7 @@ function AppContent() {
             onBulkCommitToFirestore={handleAdminBulkCommit}
             onExitAdmin={() => navigateTo('home')}
           />
+          </Suspense>
         )}
       </main>
 
