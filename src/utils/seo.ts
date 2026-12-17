@@ -33,7 +33,7 @@ export function applySeo(opts: { title: string; description: string; path: strin
   setMeta('meta[property="og:title"]', 'content', opts.title);
   setMeta('meta[property="og:description"]', 'content', opts.description);
   setMeta('meta[property="og:url"]', 'content', url);
-  setMeta('meta[property="og:image"]', 'content', opts.image ? new URL(opts.image.startsWith('/') ? `${basePath()}${opts.image}` : opts.image, window.location.origin).href : `${window.location.origin}${basePath()}/og-image.svg`);
+  setMeta('meta[property="og:image"]', 'content', opts.image ? new URL(opts.image.startsWith('/') ? `${basePath()}${opts.image}` : opts.image, window.location.origin).href : `${window.location.origin}${basePath()}/og-image.png`);
   setMeta('meta[name="twitter:title"]', 'content', opts.title);
   setMeta('meta[name="twitter:description"]', 'content', opts.description);
   let script = document.getElementById('phonedam-jsonld') as HTMLScriptElement | null;
