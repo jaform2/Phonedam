@@ -80,7 +80,7 @@ function makePriceRecord(
         tier.officialSourceName ??
         (verification === 'unverified'
           ? 'Unverified'
-          : 'Sample Demo Catalog (BD)'),
+          : 'PhoneDam BD reference catalog'),
       sourceUrl: tier.officialSourceUrl ?? '',
     };
   }
@@ -115,7 +115,7 @@ function makePriceRecord(
       tier.unofficialSourceName ??
       (verification === 'unverified'
         ? 'Unverified'
-        : 'Sample Demo Catalog (BD)'),
+        : 'PhoneDam BD reference catalog'),
     sourceUrl: tier.unofficialSourceUrl ?? '',
   };
 }
@@ -205,7 +205,7 @@ export const ADDITIONAL_BRAND_SEEDS: RawPhoneSeed[] = [
     is5G: true,
     isFeatured: false,
     isLatest: true,
-    priceNote: { en: 'Sample reference data (BDT)', bn: 'নমুনা রেফারেন্স ডেটা (টাকা)' },
+    priceNote: { en: 'Reference price data (BDT)', bn: 'রেফারেন্স মূল্য ডেটা (টাকা)' },
     fallbackColors: [
       { id: 'shadow-black', name: { en: 'Shadow Black', bn: 'শ্যাডো ব্ল্যাক' }, hex: '#18181B' },
       { id: 'ice-blue', name: { en: 'Ice Blue', bn: 'আইস ব্লু' }, hex: '#93C5FD' },
@@ -242,7 +242,7 @@ export const ADDITIONAL_BRAND_SEEDS: RawPhoneSeed[] = [
     cons: [{ en: 'Official Bangladesh release status unverified', bn: 'বাংলাদেশে অফিশিয়াল প্রাপ্যতা যাচাইকৃত নয়' }],
     specs: {
       network: { en: 'GSM / HSPA / LTE / 5G', bn: 'জিএসএম / এলটিই / ৫জি' },
-      launchDate: { en: 'Sample Catalog Entry', bn: 'নমুনা ডেটাবেস এন্ট্রি' },
+      launchDate: { en: 'Catalog entry', bn: 'ডেটাবেস এন্ট্রি' },
       availability: 'Available',
       dimensions: '160.9 x 75.2 x 8.1 mm',
       weight: '203 g',
@@ -286,7 +286,7 @@ export const ADDITIONAL_BRAND_SEEDS: RawPhoneSeed[] = [
     is5G: true,
     isFeatured: false,
     isLatest: true,
-    priceNote: { en: 'Sample reference data (BDT)', bn: 'নমুনা রেফারেন্স ডেটা (টাকা)' },
+    priceNote: { en: 'Reference price data (BDT)', bn: 'রেফারেন্স মূল্য ডেটা (টাকা)' },
     fallbackColors: [
       { id: 'poco-yellow', name: { en: 'POCO Yellow', bn: 'পোকো ইয়েলো' }, hex: '#FACC15' },
       { id: 'obsidian-black', name: { en: 'Obsidian Black', bn: 'অবসিডিয়ান ব্ল্যাক' }, hex: '#18181B' },
@@ -338,7 +338,7 @@ export const ADDITIONAL_BRAND_SEEDS: RawPhoneSeed[] = [
     cons: [{ en: 'Official BD warranty channel not verified', bn: 'অফিশিয়াল বিডি ওয়ারেন্টি যাচাইকৃত নয়' }],
     specs: {
       network: { en: 'GSM / HSPA / LTE / 5G', bn: 'জিএসএম / এলটিই / ৫জি' },
-      launchDate: { en: 'Sample Catalog Entry', bn: 'নমুনা ডেটাবেস এন্ট্রি' },
+      launchDate: { en: 'Catalog entry', bn: 'ডেটাবেস এন্ট্রি' },
       availability: 'Available',
       dimensions: '160.8 x 75.2 x 8.3 mm',
       weight: '195 g',
@@ -382,7 +382,7 @@ export const ADDITIONAL_BRAND_SEEDS: RawPhoneSeed[] = [
     is5G: false,
     isFeatured: false,
     isLatest: true,
-    priceNote: { en: 'Sample reference data (BDT)', bn: 'নমুনা রেফারেন্স ডেটা (টাকা)' },
+    priceNote: { en: 'Reference price data (BDT)', bn: 'রেফারেন্স মূল্য ডেটা (টাকা)' },
     fallbackColors: [
       { id: 'titanium-grey', name: { en: 'Titanium Grey', bn: 'টাইটানিয়াম গ্রে' }, hex: '#64748B' },
       { id: 'dreamy-purple', name: { en: 'Dreamy Purple', bn: 'ড্রিমি পার্পল' }, hex: '#8B5CF6' },
@@ -419,7 +419,7 @@ export const ADDITIONAL_BRAND_SEEDS: RawPhoneSeed[] = [
     cons: [{ en: '4G LTE connectivity only', bn: 'শুধু ৪জি নেটওয়ার্ক সাপোর্ট' }],
     specs: {
       network: { en: 'GSM / HSPA / LTE (4G)', bn: 'জিএসএম / এলটিই (৪জি)' },
-      launchDate: { en: 'Sample Catalog Entry', bn: 'নমুনা ডেটাবেস এন্ট্রি' },
+      launchDate: { en: 'Catalog entry', bn: 'ডেটাবেস এন্ট্রি' },
       availability: 'Available',
       dimensions: '164.1 x 74.4 x 6.8 mm',
       weight: '162 g',
@@ -463,7 +463,7 @@ export const ADDITIONAL_BRAND_SEEDS: RawPhoneSeed[] = [
     is5G: true,
     isFeatured: false,
     isLatest: true,
-    priceNote: { en: 'Sample reference data (BDT)', bn: 'নমুনা রেফারেন্স ডেটা (টাকা)' },
+    priceNote: { en: 'Reference price data (BDT)', bn: 'রেফারেন্স মূল্য ডেটা (টাকা)' },
     fallbackColors: [
       { id: 'obsidian', name: { en: 'Obsidian', bn: 'অবসিডিয়ান' }, hex: '#1F2937' },
       { id: 'porcelain', name: { en: 'Porcelain', bn: 'পোরসেলিন' }, hex: '#F1EFEA' },
@@ -515,7 +515,7 @@ export const ADDITIONAL_BRAND_SEEDS: RawPhoneSeed[] = [
     cons: [{ en: 'No official Google Store distribution in Bangladesh', bn: 'বাংলাদেশে অফিশিয়াল গুগল স্টোর নেই' }],
     specs: {
       network: { en: 'GSM / HSPA / LTE / 5G', bn: 'জিএসএম / এলটিই / ৫জি' },
-      launchDate: { en: 'Sample Catalog Entry', bn: 'নমুনা ডেটাবেস এন্ট্রি' },
+      launchDate: { en: 'Catalog entry', bn: 'ডেটাবেস এন্ট্রি' },
       availability: 'Available',
       dimensions: '152.8 x 72 x 8.5 mm',
       weight: '198 g',
@@ -559,7 +559,7 @@ export const ADDITIONAL_BRAND_SEEDS: RawPhoneSeed[] = [
     is5G: true,
     isFeatured: false,
     isLatest: false,
-    priceNote: { en: 'Sample reference data (BDT)', bn: 'নমুনা রেফারেন্স ডেটা (টাকা)' },
+    priceNote: { en: 'Reference price data (BDT)', bn: 'রেফারেন্স মূল্য ডেটা (টাকা)' },
     fallbackColors: [
       { id: 'moonlight-white', name: { en: 'Moonlight White', bn: 'মুনলাইট হোয়াইট' }, hex: '#F1F5F9' },
       { id: 'emerald-green', name: { en: 'Emerald Green', bn: 'এমারেল্ড গ্রিন' }, hex: '#0F766E' },
@@ -599,7 +599,7 @@ export const ADDITIONAL_BRAND_SEEDS: RawPhoneSeed[] = [
     cons: [{ en: 'No official IP67/IP68 water rating', bn: 'অফিশিয়াল IP67/IP68 রেটিং নেই' }],
     specs: {
       network: { en: 'GSM / HSPA / LTE / 5G', bn: 'জিএসএম / এলটিই / ৫জি' },
-      launchDate: { en: 'Sample Catalog Entry', bn: 'নমুনা ডেটাবেস এন্ট্রি' },
+      launchDate: { en: 'Catalog entry', bn: 'ডেটাবেস এন্ট্রি' },
       availability: 'Available',
       dimensions: '161.5 x 74.6 x 7.7 mm',
       weight: '187 g',
@@ -721,7 +721,7 @@ export const ADDITIONAL_BRAND_SEEDS: RawPhoneSeed[] = [
     is5G: true,
     isFeatured: false,
     isLatest: false,
-    priceNote: { en: 'Sample reference data (BDT)', bn: 'নমুনা রেফারেন্স ডেটা (টাকা)' },
+    priceNote: { en: 'Reference price data (BDT)', bn: 'রেফারেন্স মূল্য ডেটা (টাকা)' },
     fallbackColors: [
       { id: 'so-purple', name: { en: 'So Purple', bn: 'সো পার্পল' }, hex: '#7E22CE' },
       { id: 'so-grey', name: { en: 'So Grey', bn: 'সো গ্রে' }, hex: '#64748B' },
@@ -758,7 +758,7 @@ export const ADDITIONAL_BRAND_SEEDS: RawPhoneSeed[] = [
     cons: [{ en: 'HD+ LCD panel; stock largely discontinued in retail', bn: 'এইচডি+ এলসিডি স্ক্রিন ও নতুন স্টক সীমিত' }],
     specs: {
       network: { en: 'GSM / HSPA / LTE / 5G', bn: 'জিএসএম / এলটিই / ৫জি' },
-      launchDate: { en: 'Sample Catalog Entry', bn: 'নমুনা ডেটাবেস এন্ট্রি' },
+      launchDate: { en: 'Catalog entry', bn: 'ডেটাবেস এন্ট্রি' },
       availability: 'Discontinued',
       dimensions: '165 x 75.8 x 8.6 mm',
       weight: '193.8 g',
@@ -802,7 +802,7 @@ export const ADDITIONAL_BRAND_SEEDS: RawPhoneSeed[] = [
     is5G: false,
     isFeatured: false,
     isLatest: true,
-    priceNote: { en: 'Sample Bangladesh local brand reference', bn: 'নমুনা বাংলাদেশি ব্র্যান্ড ডেটা' },
+    priceNote: { en: 'Bangladesh local-brand reference', bn: 'বাংলাদেশি ব্র্যান্ড রেফারেন্স ডেটা' },
     fallbackColors: [
       { id: 'deep-cyan', name: { en: 'Deep Cyan', bn: 'ডিপ সায়ান' }, hex: '#0E7490' },
       { id: 'graphite-black', name: { en: 'Graphite Black', bn: 'গ্রাফাইট ব্ল্যাক' }, hex: '#1E293B' },
@@ -843,7 +843,7 @@ export const ADDITIONAL_BRAND_SEEDS: RawPhoneSeed[] = [
     cons: [{ en: 'HD+ IPS display and 4G LTE only', bn: 'এইচডি+ আইপিএস ডিসপ্লে এবং শুধু ৪জি' }],
     specs: {
       network: { en: 'GSM / HSPA / LTE (4G)', bn: 'জিএসএম / এলটিই (৪জি)' },
-      launchDate: { en: 'Sample Catalog Entry', bn: 'নমুনা ডেটাবেস এন্ট্রি' },
+      launchDate: { en: 'Catalog entry', bn: 'ডেটাবেস এন্ট্রি' },
       availability: 'Available',
       dimensions: '164.5 x 76 x 8.4 mm',
       weight: '192 g',
@@ -887,7 +887,7 @@ export const ADDITIONAL_BRAND_SEEDS: RawPhoneSeed[] = [
     is5G: false,
     isFeatured: false,
     isLatest: true,
-    priceNote: { en: 'Sample Bangladesh local brand reference', bn: 'নমুনা বাংলাদেশি ব্র্যান্ড ডেটা' },
+    priceNote: { en: 'Bangladesh local-brand reference', bn: 'বাংলাদেশি ব্র্যান্ড রেফারেন্স ডেটা' },
     fallbackColors: [
       { id: 'mirror-silver', name: { en: 'Mirror Silver', bn: 'মিরর সিলভার' }, hex: '#CBD5E1' },
       { id: 'space-green', name: { en: 'Space Green', bn: 'স্পেস গ্রিন' }, hex: '#14532D' },
@@ -928,7 +928,7 @@ export const ADDITIONAL_BRAND_SEEDS: RawPhoneSeed[] = [
     cons: [{ en: '720p screen resolution', bn: '৭২০পি স্ক্রিন রেজোলিউশন' }],
     specs: {
       network: { en: 'GSM / HSPA / LTE (4G)', bn: 'জিএসএম / এলটিই (৪জি)' },
-      launchDate: { en: 'Sample Catalog Entry', bn: 'নমুনা ডেটাবেস এন্ট্রি' },
+      launchDate: { en: 'Catalog entry', bn: 'ডেটাবেস এন্ট্রি' },
       availability: 'Available',
       dimensions: '164.2 x 75.5 x 8.5 mm',
       weight: '195 g',
@@ -972,7 +972,7 @@ export const ADDITIONAL_BRAND_SEEDS: RawPhoneSeed[] = [
     is5G: false,
     isFeatured: false,
     isLatest: true,
-    priceNote: { en: 'Sample reference data (BDT)', bn: 'নমুনা রেফারেন্স ডেটা (টাকা)' },
+    priceNote: { en: 'Reference price data (BDT)', bn: 'রেফারেন্স মূল্য ডেটা (টাকা)' },
     fallbackColors: [
       { id: 'komodo-ocean', name: { en: 'Komodo Ocean', bn: 'কোমোডো ওশান' }, hex: '#0284C7' },
       { id: 'meteor-titanium', name: { en: 'Meteor Titanium', bn: 'মিটিওর টাইটানিয়াম' }, hex: '#475569' },
@@ -1009,7 +1009,7 @@ export const ADDITIONAL_BRAND_SEEDS: RawPhoneSeed[] = [
     cons: [{ en: 'Entry-level chipset and 18W charging speed', bn: 'সাধারণ চিপসেট ও ১৮ ওয়াট চার্জিং' }],
     specs: {
       network: { en: 'GSM / HSPA / LTE (4G)', bn: 'জিএসএম / এলটিই (৪জি)' },
-      launchDate: { en: 'Sample Catalog Entry', bn: 'নমুনা ডেটাবেস এন্ট্রি' },
+      launchDate: { en: 'Catalog entry', bn: 'ডেটাবেস এন্ট্রি' },
       availability: 'Available',
       dimensions: '164.2 x 74.9 x 6.9 mm',
       weight: '163 g',

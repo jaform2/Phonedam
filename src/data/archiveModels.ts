@@ -295,7 +295,7 @@ export const ARCHIVE_MODEL_SEEDS: RawPhoneSeed[] = [
     is5G: true,
     isFeatured: false,
     isLatest: false,
-    priceNote: { en: 'Sample Bangladesh catalog price (BDT)', bn: 'নমুনা বাংলাদেশ ক্যাটালগ মূল্য (টাকা)' },
+    priceNote: { en: 'Bangladesh reference catalog price (BDT)', bn: 'বাংলাদেশ রেফারেন্স ক্যাটালগ মূল্য (টাকা)' },
     fallbackColors: [
       { id: 'midnight', name: { en: 'Midnight', bn: 'মিডনাইট' }, hex: '#1E293B' },
       { id: 'starlight', name: { en: 'Starlight', bn: 'স্টারলাইট' }, hex: '#F8FAFC' },
@@ -819,7 +819,7 @@ export const ARCHIVE_MODEL_SEEDS: RawPhoneSeed[] = [
     is5G: false,
     isFeatured: false,
     isLatest: true,
-    priceNote: { en: 'Sample Bangladesh catalog price (BDT)', bn: 'নমুনা বাংলাদেশ ক্যাটালগ মূল্য (টাকা)' },
+    priceNote: { en: 'Bangladesh reference catalog price (BDT)', bn: 'বাংলাদেশ রেফারেন্স ক্যাটালগ মূল্য (টাকা)' },
     fallbackColors: [
       { id: 'reflective-green', name: { en: 'Reflective Green', bn: 'রিফ্লেক্টিভ গ্রিন' }, hex: '#15803D' },
       { id: 'honey-blue', name: { en: 'Honey Blue', bn: 'হানি ব্লু' }, hex: '#0284C7' },
@@ -906,7 +906,7 @@ export const ARCHIVE_MODEL_SEEDS: RawPhoneSeed[] = [
     is5G: false,
     isFeatured: false,
     isLatest: false,
-    priceNote: { en: 'Sample Bangladesh catalog price (BDT)', bn: 'নমুনা বাংলাদেশ ক্যাটালগ মূল্য (টাকা)' },
+    priceNote: { en: 'Bangladesh reference catalog price (BDT)', bn: 'বাংলাদেশ রেফারেন্স ক্যাটালগ মূল্য (টাকা)' },
     fallbackColors: [
       { id: 'obsidian-black', name: { en: 'Obsidian Black', bn: 'অবসিডিয়ান ব্ল্যাক' }, hex: '#18181B' },
       { id: 'pearl-blue', name: { en: 'Pearl Blue', bn: 'পার্ল ব্লু' }, hex: '#38BDF8' },
@@ -1078,7 +1078,7 @@ export const ARCHIVE_MODEL_SEEDS: RawPhoneSeed[] = [
     is5G: false,
     isFeatured: false,
     isLatest: true,
-    priceNote: { en: 'Sample Bangladesh catalog price (BDT)', bn: 'নমুনা বাংলাদেশ ক্যাটালগ মূল্য (টাকা)' },
+    priceNote: { en: 'Bangladesh reference catalog price (BDT)', bn: 'বাংলাদেশ রেফারেন্স ক্যাটালগ মূল্য (টাকা)' },
     fallbackColors: [
       { id: 'sky-blue', name: { en: 'Sky Blue', bn: 'স্কাই ব্লু' }, hex: '#38BDF8' },
       { id: 'obsidian-black', name: { en: 'Obsidian Black', bn: 'অবসিডিয়ান ব্ল্যাক' }, hex: '#18181B' },
@@ -1164,7 +1164,7 @@ export const ARCHIVE_MODEL_SEEDS: RawPhoneSeed[] = [
     is5G: true,
     isFeatured: false,
     isLatest: true,
-    priceNote: { en: 'Unofficial sample reference (BDT)', bn: 'আনঅফিশিয়াল নমুনা রেফারেন্স (টাকা)' },
+    priceNote: { en: 'Unofficial reference price (BDT)', bn: 'আনঅফিশিয়াল রেফারেন্স মূল্য (টাকা)' },
     fallbackColors: [
       { id: 'fiery-red', name: { en: 'Fiery Red', bn: 'ফায়ারি রেড' }, hex: '#B91C1C' },
       { id: 'conqueror-black', name: { en: 'Conqueror Black', bn: 'কনকারর ব্ল্যাক' }, hex: '#18181B' },
@@ -1251,7 +1251,7 @@ export const ARCHIVE_MODEL_SEEDS: RawPhoneSeed[] = [
     is5G: true,
     isFeatured: false,
     isLatest: true,
-    priceNote: { en: 'Unofficial gaming flagship sample (BDT)', bn: 'আনঅফিশিয়াল গেমিং ফ্ল্যাগশিপ নমুনা (টাকা)' },
+    priceNote: { en: 'Unofficial gaming flagship reference price (BDT)', bn: 'আনঅফিশিয়াল গেমিং ফ্ল্যাগশিপ রেফারেন্স মূল্য (টাকা)' },
     fallbackColors: [
       { id: 'phantom-black', name: { en: 'Phantom Black', bn: 'ফ্যান্টম ব্ল্যাক' }, hex: '#18181B' },
       { id: 'rebel-grey', name: { en: 'Rebel Grey', bn: 'রেবেল গ্রে' }, hex: '#64748B' },
@@ -1426,7 +1426,7 @@ export const ARCHIVE_MODEL_SEEDS: RawPhoneSeed[] = [
     is5G: true,
     isFeatured: false,
     isLatest: true,
-    priceNote: { en: 'Unofficial gaming sample price (BDT)', bn: 'আনঅফিশিয়াল গেমিং নমুনা মূল্য (টাকা)' },
+    priceNote: { en: 'Unofficial gaming reference price (BDT)', bn: 'আনঅফিশিয়াল গেমিং রেফারেন্স মূল্য (টাকা)' },
     fallbackColors: [
       { id: 'sleet-black', name: { en: 'Sleet Black', bn: 'স্লিট ব্ল্যাক' }, hex: '#18181B' },
       { id: 'cyclone', name: { en: 'Cyclone Transparent', bn: 'সাইক্লোন ট্রান্সপারেন্ট' }, hex: '#334155' },

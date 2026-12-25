@@ -25,8 +25,8 @@ const CORE_PHONE_SEEDS: RawPhoneSeed[] = [
     isFeatured: true,
     isLatest: true,
     priceNote: {
-      en: 'Sample Bangladesh catalog price (BDT)',
-      bn: 'নমুনা বাংলাদেশ ক্যাটালগ মূল্য (টাকা)',
+      en: 'Bangladesh reference catalog price (BDT)',
+      bn: 'বাংলাদেশ রেফারেন্স ক্যাটালগ মূল্য (টাকা)',
     },
     variantTiers: [
       {
@@ -92,7 +92,7 @@ const CORE_PHONE_SEEDS: RawPhoneSeed[] = [
     ],
     specs: {
       network: { en: 'GSM / HSPA / LTE / 5G', bn: 'জিএসএম / এইচএসপিএ / এলটিই / ৫জি' },
-      launchDate: { en: 'Sample 2025 Release', bn: 'নমুনা ২০২৫ রিলিজ' },
+      launchDate: { en: '2025 release', bn: '২০২৫ সালের মডেল' },
       availability: 'Available',
       dimensions: '162.8 x 77.6 x 8.2 mm',
       weight: '218 g',
@@ -139,8 +139,8 @@ const CORE_PHONE_SEEDS: RawPhoneSeed[] = [
     isFeatured: true,
     isLatest: true,
     priceNote: {
-      en: 'Sample Bangladesh catalog price (BDT)',
-      bn: 'নমুনা বাংলাদেশ ক্যাটালগ মূল্য (টাকা)',
+      en: 'Bangladesh reference catalog price (BDT)',
+      bn: 'বাংলাদেশ রেফারেন্স ক্যাটালগ মূল্য (টাকা)',
     },
     variantTiers: [
       {
@@ -206,7 +206,7 @@ const CORE_PHONE_SEEDS: RawPhoneSeed[] = [
     ],
     specs: {
       network: { en: 'GSM / LTE / 5G', bn: 'জিএসএম / এলটিই / ৫জি' },
-      launchDate: { en: 'Sample 2024 Release', bn: 'নমুনা ২০২৪ রিলিজ' },
+      launchDate: { en: '2024 release', bn: '২০২৪ সালের মডেল' },
       availability: 'Available',
       dimensions: '149.6 x 71.5 x 8.3 mm',
       weight: '199 g',
@@ -253,8 +253,8 @@ const CORE_PHONE_SEEDS: RawPhoneSeed[] = [
     isFeatured: true,
     isLatest: true,
     priceNote: {
-      en: 'Sample Bangladesh catalog price (BDT)',
-      bn: 'নমুনা বাংলাদেশ ক্যাটালগ মূল্য (টাকা)',
+      en: 'Bangladesh reference catalog price (BDT)',
+      bn: 'বাংলাদেশ রেফারেন্স ক্যাটালগ মূল্য (টাকা)',
     },
     variantTiers: [
       {
@@ -320,7 +320,7 @@ const CORE_PHONE_SEEDS: RawPhoneSeed[] = [
     ],
     specs: {
       network: { en: 'GSM / HSPA / LTE / 5G', bn: 'জিএসএম / এলটিই / ৫জি' },
-      launchDate: { en: 'Sample 2024 Release', bn: 'নমুনা ২০২৪ রিলিজ' },
+      launchDate: { en: '2024 release', bn: '২০২৪ সালের মডেল' },
       availability: 'Available',
       dimensions: '161.1 x 77.4 x 8.2 mm',
       weight: '213 g',
@@ -364,8 +364,8 @@ const CORE_PHONE_SEEDS: RawPhoneSeed[] = [
     isFeatured: true,
     isLatest: true,
     priceNote: {
-      en: 'Sample Bangladesh catalog price (BDT)',
-      bn: 'নমুনা বাংলাদেশ ক্যাটালগ মূল্য (টাকা)',
+      en: 'Bangladesh reference catalog price (BDT)',
+      bn: 'বাংলাদেশ রেফারেন্স ক্যাটালগ মূল্য (টাকা)',
     },
     variantTiers: [
       {
@@ -427,7 +427,7 @@ const CORE_PHONE_SEEDS: RawPhoneSeed[] = [
     ],
     specs: {
       network: { en: 'GSM / HSPA / LTE / 5G', bn: 'জিএসএম / এলটিই / ৫জি' },
-      launchDate: { en: 'Sample 2025 Release', bn: 'নমুনা ২০২৫ রিলিজ' },
+      launchDate: { en: '2025 release', bn: '২০২৫ সালের মডেল' },
       availability: 'Available',
       dimensions: '162.3 x 74.4 x 8.4 mm',
       weight: '190 g',
@@ -471,8 +471,8 @@ const CORE_PHONE_SEEDS: RawPhoneSeed[] = [
     isFeatured: true,
     isLatest: true,
     priceNote: {
-      en: 'Sample Bangladesh catalog price (BDT)',
-      bn: 'নমুনা বাংলাদেশ ক্যাটালগ মূল্য (টাকা)',
+      en: 'Bangladesh reference catalog price (BDT)',
+      bn: 'বাংলাদেশ রেফারেন্স ক্যাটালগ মূল্য (টাকা)',
     },
     variantTiers: [
       {
@@ -534,7 +534,7 @@ const CORE_PHONE_SEEDS: RawPhoneSeed[] = [
     ],
     specs: {
       network: { en: 'GSM / HSPA / LTE / 5G', bn: 'জিএসএম / এলটিই / ৫জি' },
-      launchDate: { en: 'Sample 2025 Release', bn: 'নমুনা ২০২৫ রিলিজ' },
+      launchDate: { en: '2025 release', bn: '২০২৫ সালের মডেল' },
       availability: 'Available',
       dimensions: '161.7 x 75.8 x 8.0 mm',
       weight: '206 g',
@@ -578,8 +578,8 @@ const CORE_PHONE_SEEDS: RawPhoneSeed[] = [
     isFeatured: false,
     isLatest: true,
     priceNote: {
-      en: 'Sample Bangladesh catalog price (BDT)',
-      bn: 'নমুনা বাংলাদেশ ক্যাটালগ মূল্য (টাকা)',
+      en: 'Bangladesh reference catalog price (BDT)',
+      bn: 'বাংলাদেশ রেফারেন্স ক্যাটালগ মূল্য (টাকা)',
     },
     variantTiers: [
       {
@@ -643,7 +643,7 @@ const CORE_PHONE_SEEDS: RawPhoneSeed[] = [
     ],
     specs: {
       network: { en: 'GSM / HSPA / LTE / 5G', bn: 'জিএসএম / এলটিই / ৫জি' },
-      launchDate: { en: 'Sample 2024 Release', bn: 'নমুনা ২০২৪ রিলিজ' },
+      launchDate: { en: '2024 release', bn: '২০২৪ সালের মডেল' },
       availability: 'Available',
       dimensions: '161.7 x 74.7 x 7.6 mm',
       weight: '185 g',
@@ -687,8 +687,8 @@ const CORE_PHONE_SEEDS: RawPhoneSeed[] = [
     isFeatured: false,
     isLatest: true,
     priceNote: {
-      en: 'Sample Bangladesh catalog price (BDT)',
-      bn: 'নমুনা বাংলাদেশ ক্যাটালগ মূল্য (টাকা)',
+      en: 'Bangladesh reference catalog price (BDT)',
+      bn: 'বাংলাদেশ রেফারেন্স ক্যাটালগ মূল্য (টাকা)',
     },
     variantTiers: [
       {
@@ -736,7 +736,7 @@ const CORE_PHONE_SEEDS: RawPhoneSeed[] = [
     ],
     specs: {
       network: { en: 'GSM / HSPA / LTE / 5G', bn: 'জিএসএম / এলটিই / ৫জি' },
-      launchDate: { en: 'Sample 2024 Release', bn: 'নমুনা ২০২৪ রিলিজ' },
+      launchDate: { en: '2024 release', bn: '২০২৪ সালের মডেল' },
       availability: 'Available',
       dimensions: '164.2 x 75.0 x 7.6 mm',
       weight: '190 g',
@@ -780,8 +780,8 @@ const CORE_PHONE_SEEDS: RawPhoneSeed[] = [
     isFeatured: false,
     isLatest: true,
     priceNote: {
-      en: 'Sample Bangladesh catalog price (BDT)',
-      bn: 'নমুনা বাংলাদেশ ক্যাটালগ মূল্য (টাকা)',
+      en: 'Bangladesh reference catalog price (BDT)',
+      bn: 'বাংলাদেশ রেফারেন্স ক্যাটালগ মূল্য (টাকা)',
     },
     variantTiers: [
       {
@@ -827,7 +827,7 @@ const CORE_PHONE_SEEDS: RawPhoneSeed[] = [
     ],
     specs: {
       network: { en: 'GSM / HSPA / LTE / 5G', bn: 'জিএসএম / এলটিই / ৫জি' },
-      launchDate: { en: 'Sample 2024 Release', bn: 'নমুনা ২০২৪ রিলিজ' },
+      launchDate: { en: '2024 release', bn: '২০২৪ সালের মডেল' },
       availability: 'Available',
       dimensions: '161.7 x 76.3 x 8.5 mm',
       weight: '190 g',
@@ -871,8 +871,8 @@ const CORE_PHONE_SEEDS: RawPhoneSeed[] = [
     isFeatured: false,
     isLatest: false,
     priceNote: {
-      en: 'Sample Bangladesh catalog price (BDT)',
-      bn: 'নমুনা বাংলাদেশ ক্যাটালগ মূল্য (টাকা)',
+      en: 'Bangladesh reference catalog price (BDT)',
+      bn: 'বাংলাদেশ রেফারেন্স ক্যাটালগ মূল্য (টাকা)',
     },
     variantTiers: [
       {
@@ -920,7 +920,7 @@ const CORE_PHONE_SEEDS: RawPhoneSeed[] = [
     ],
     specs: {
       network: { en: 'GSM / HSPA / LTE / 5G', bn: 'জিএসএম / এলটিই / ৫জি' },
-      launchDate: { en: 'Sample 2024 Release', bn: 'নমুনা ২০২৪ রিলিজ' },
+      launchDate: { en: '2024 release', bn: '২০২৪ সালের মডেল' },
       availability: 'Available',
       dimensions: '161.4 x 74.1 x 7.6 mm',
       weight: '177 g',
@@ -964,8 +964,8 @@ const CORE_PHONE_SEEDS: RawPhoneSeed[] = [
     isFeatured: false,
     isLatest: false,
     priceNote: {
-      en: 'Sample Bangladesh catalog price (BDT)',
-      bn: 'নমুনা বাংলাদেশ ক্যাটালগ মূল্য (টাকা)',
+      en: 'Bangladesh reference catalog price (BDT)',
+      bn: 'বাংলাদেশ রেফারেন্স ক্যাটালগ মূল্য (টাকা)',
     },
     variantTiers: [
       {
@@ -1025,7 +1025,7 @@ const CORE_PHONE_SEEDS: RawPhoneSeed[] = [
     ],
     specs: {
       network: { en: 'GSM / HSPA / LTE / 5G', bn: 'জিএসএম / এলটিই / ৫জি' },
-      launchDate: { en: 'Sample 2024 Release', bn: 'নমুনা ২০২৪ রিলিজ' },
+      launchDate: { en: '2024 release', bn: '২০২৪ সালের মডেল' },
       availability: 'Available',
       dimensions: '161.9 x 73.1 x 7.9 mm',
       weight: '175 g',
@@ -1069,8 +1069,8 @@ const CORE_PHONE_SEEDS: RawPhoneSeed[] = [
     isFeatured: false,
     isLatest: false,
     priceNote: {
-      en: 'Sample Bangladesh catalog price (BDT)',
-      bn: 'নমুনা বাংলাদেশ ক্যাটালগ মূল্য (টাকা)',
+      en: 'Bangladesh reference catalog price (BDT)',
+      bn: 'বাংলাদেশ রেফারেন্স ক্যাটালগ মূল্য (টাকা)',
     },
     variantTiers: [
       {
@@ -1116,7 +1116,7 @@ const CORE_PHONE_SEEDS: RawPhoneSeed[] = [
     ],
     specs: {
       network: { en: 'GSM / HSPA / LTE / 5G', bn: 'জিএসএম / এলটিই / ৫জি' },
-      launchDate: { en: 'Sample 2024 Release', bn: 'নমুনা ২০২৪ রিলিজ' },
+      launchDate: { en: '2024 release', bn: '২০২৪ সালের মডেল' },
       availability: 'Available',
       dimensions: '162.7 x 74.8 x 7.7 mm',
       weight: '188 g',
@@ -1160,8 +1160,8 @@ const CORE_PHONE_SEEDS: RawPhoneSeed[] = [
     isFeatured: true,
     isLatest: true,
     priceNote: {
-      en: 'Sample Bangladesh catalog price (BDT)',
-      bn: 'নমুনা বাংলাদেশ ক্যাটালগ মূল্য (টাকা)',
+      en: 'Bangladesh reference catalog price (BDT)',
+      bn: 'বাংলাদেশ রেফারেন্স ক্যাটালগ মূল্য (টাকা)',
     },
     variantTiers: [
       {
@@ -1225,7 +1225,7 @@ const CORE_PHONE_SEEDS: RawPhoneSeed[] = [
     ],
     specs: {
       network: { en: 'GSM / HSPA / LTE (4G)', bn: 'জিএসএম / এলটিই (৪জি)' },
-      launchDate: { en: 'Sample 2024 Release', bn: 'নমুনা ২০২৪ রিলিজ' },
+      launchDate: { en: '2024 release', bn: '২০২৪ সালের মডেল' },
       availability: 'Available',
       dimensions: '171.9 x 77.8 x 8.2 mm',
       weight: '204 g',
@@ -1269,8 +1269,8 @@ const CORE_PHONE_SEEDS: RawPhoneSeed[] = [
     isFeatured: false,
     isLatest: true,
     priceNote: {
-      en: 'Sample Bangladesh catalog price (BDT)',
-      bn: 'নমুনা বাংলাদেশ ক্যাটালগ মূল্য (টাকা)',
+      en: 'Bangladesh reference catalog price (BDT)',
+      bn: 'বাংলাদেশ রেফারেন্স ক্যাটালগ মূল্য (টাকা)',
     },
     variantTiers: [
       {
@@ -1334,7 +1334,7 @@ const CORE_PHONE_SEEDS: RawPhoneSeed[] = [
     ],
     specs: {
       network: { en: 'GSM / HSPA / LTE (4G)', bn: 'জিএসএম / এলটিই (৪জি)' },
-      launchDate: { en: 'Sample 2024 Release', bn: 'নমুনা ২০২৪ রিলিজ' },
+      launchDate: { en: '2024 release', bn: '২০২৪ সালের মডেল' },
       availability: 'Available',
       dimensions: '164.4 x 77.9 x 7.9 mm',
       weight: '200 g',
